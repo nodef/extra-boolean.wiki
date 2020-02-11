@@ -1,31 +1,31 @@
 Checks if antecedent [<=>] consequent (x <=> y).
 
 ```javascript
-boolean.imp(x, y);
+boolean.eqv(x, y);
 x: antecedent
 y: consequent
-// --> x IMP y
+// --> x EQV y
 ```
 
 ```javascript
 const boolean = require('extra-boolean');
 
-boolean.imp(false, false);
+boolean.eqv(false, false);
 // true
 
-boolean.imp(false, true);
+boolean.eqv(true, true);
 // true
 
-boolean.imp(true, true);
-// true
+boolean.eqv(false, true);
+// false
 
-boolean.imp(true, false);
+boolean.eqv(true, false);
 // false
 ```
 
 ### references
 
 - [Boolean opeartors: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
-- [Imp operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/imp-operator)
+- [Eqv operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/eqv-operator)
 
-[<=>]: https://en.wikipedia.org/wiki/Material_conditional
+[<=>]: https://en.wikipedia.org/wiki/Logical_biconditional
