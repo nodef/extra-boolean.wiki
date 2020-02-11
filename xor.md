@@ -19,6 +19,7 @@ boolean.xor(true, false);
 
 ### references
 
+- [Boolean opeartors: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
 - [Xor operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/xor-operator)
 
 [exclusive-or]: https://en.wikipedia.org/wiki/Exclusive_or
