@@ -1,4 +1,4 @@
-Checks if condition [<=>] conclusion (x <=> y).
+Checks if antecedent [<=>] consequent (x <=> y).
 
 ```javascript
 boolean.imp(x, y);
