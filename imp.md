@@ -2,8 +2,8 @@ Checks if condition [=>] conclusion (x => y).
 
 ```javascript
 boolean.imp(x, y);
-x: condition
-y: conclusion
+x: antecedent
+y: consequent
 // --> x IMP y
 ```
 
