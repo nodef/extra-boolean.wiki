@@ -1,22 +1,19 @@
-Removes all elements from map.
+Checks if value is boolean.
 
 ```javascript
-BiMap.prototype.clear();
-// --> undefined
+boolean.is(value);
+// --> true if boolean
 ```
 
 ```javascript
-const BiMap = require('extra-bimap');
+const boolean = require('extra-boolean');
 
-var m = new BiMap();
-// BiMap [Map] {}
+boolean.is(false);
+// true
 
-m.set(1, 'a');
-// BiMap [Map] { 1 => 'a' }
+boolean.is(0);
+// false
 
-m.set(2, 'b');
-// BiMap [Map] { 1 => 'a', 2 => 'b' }
-
-m.clear();
-// BiMap [Map] {}
+boolean.is('1');
+// false
 ```
