@@ -21,3 +21,7 @@ boolean.parse('not off');
 boolean.parse('truthy');
 // true
 ```
+
+### references
+
+- [boolean](https://www.npmjs.com/package/boolean)
