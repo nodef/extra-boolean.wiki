@@ -1,20 +1,26 @@
 Checks if condition [=>] conclusion (x => y).
 
 ```javascript
-boolean.xor(x, y);
-x: first
-y: second
-// --> x XOR y
+boolean.imp(x, y);
+x: condition
+y: conclusion
+// --> x IMP y
 ```
 
 ```javascript
 const boolean = require('extra-boolean');
 
-boolean.xor(true, true);
-// false
-
-boolean.xor(true, false);
+boolean.imp(false, false);
 // true
+
+boolean.imp(false, true);
+// true
+
+boolean.imp(true, true);
+// true
+
+boolean.imp(true, false);
+// false
 ```
 
 ### references
