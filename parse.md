@@ -24,4 +24,4 @@ boolean.parse('truthy');
 
 ### references
 
-- [boolean](https://www.npmjs.com/package/boolean)
+- [boolean: NPM](https://www.npmjs.com/package/boolean)
