@@ -17,4 +17,8 @@ boolean.xor(true, false);
 // true
 ```
 
+### references
+
+- [Xor operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/xor-operator)
+
 [exclusive-or]: https://en.wikipedia.org/wiki/Exclusive_or
