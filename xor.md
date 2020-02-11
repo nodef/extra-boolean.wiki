@@ -1,4 +1,4 @@
-Gets exclusive-or of 2 boolean values.
+Gets [exclusive-or] of 2 boolean values.
 
 ```javascript
 boolean.xor(x, y);
@@ -16,3 +16,5 @@ boolean.xor(true, true);
 boolean.xor(true, false);
 // true
 ```
+
+[exclusive-or]: https://en.wikipedia.org/wiki/Exclusive_or
