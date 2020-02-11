@@ -1,9 +1,9 @@
-Checks if condition [=>] conclusion (x => y).
+Checks if condition [<=>] conclusion (x <=> y).
 
 ```javascript
 boolean.imp(x, y);
-x: condition
-y: conclusion
+x: antecedent
+y: consequent
 // --> x IMP y
 ```
 
@@ -28,4 +28,4 @@ boolean.imp(true, false);
 - [Boolean opeartors: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
 - [Imp operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/imp-operator)
 
-[=>]: https://en.wikipedia.org/wiki/Material_conditional
+[<=>]: https://en.wikipedia.org/wiki/Material_conditional
