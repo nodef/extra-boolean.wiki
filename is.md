@@ -1,4 +1,4 @@
-Checks if value is boolean.
+Checks if value is [boolean].
 
 ```javascript
 boolean.is(value);
@@ -17,3 +17,5 @@ boolean.is(0);
 boolean.is('1');
 // false
 ```
+
+[boolean]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean
