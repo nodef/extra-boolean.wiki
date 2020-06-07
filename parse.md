@@ -23,7 +23,7 @@ boolean.parse('truthy');
 
 ### references
 
-- [boolean: NPM](https://www.npmjs.com/package/boolean)
+- [boolean: @thenativeweb](https://www.npmjs.com/package/boolean)
 
 [:running:]: https://npm.runkit.com/@extra-boolean/parse
 [:vhs:]: https://asciinema.org/a/337225
