@@ -1,9 +1,8 @@
-Reads a text, and converts it to a boolean value.
+Converts string to boolean. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-boolean.parse(text);
-text: text to read
-// --> true if text => true
+boolean.parse(s);
+// s: a string
 ```
 
 ```javascript
@@ -25,3 +24,8 @@ boolean.parse('truthy');
 ### references
 
 - [boolean: NPM](https://www.npmjs.com/package/boolean)
+[:running:]: https://npm.runkit.com/@extra-boolean/parse
+[:vhs:]: https://asciinema.org/a/337225
+[:package:]: https://www.npmjs.com/package/@extra-boolean/parse
+[:moon:]: https://www.npmjs.com/package/@extra-boolean/parse.min
+[:ledger:]: https://unpkg.com/@extra-boolean/parse/

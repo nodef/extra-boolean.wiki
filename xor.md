@@ -1,10 +1,9 @@
-Gets [exclusive-or] of 2 boolean values.
+Gets [exclusive-or] of 2 boolean values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 boolean.xor(x, y);
-x: first
-y: second
-// --> x XOR y
+// x: first
+// y: second
 ```
 
 ```javascript
@@ -23,3 +22,8 @@ boolean.xor(true, false);
 - [Xor operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/xor-operator)
 
 [exclusive-or]: https://en.wikipedia.org/wiki/Exclusive_or
+[:running:]: https://npm.runkit.com/@extra-boolean/xor
+[:vhs:]: https://asciinema.org/a/337226
+[:package:]: https://www.npmjs.com/package/@extra-boolean/xor
+[:moon:]: https://www.npmjs.com/package/@extra-boolean/xor.min
+[:ledger:]: https://unpkg.com/@extra-boolean/xor/
