@@ -24,6 +24,7 @@ boolean.parse('truthy');
 ### references
 
 - [boolean: NPM](https://www.npmjs.com/package/boolean)
+
 [:running:]: https://npm.runkit.com/@extra-boolean/parse
 [:vhs:]: https://asciinema.org/a/337225
 [:package:]: https://www.npmjs.com/package/@extra-boolean/parse
