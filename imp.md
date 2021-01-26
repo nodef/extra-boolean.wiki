@@ -1,12 +1,17 @@
-Checks if antecedent => consequent (x => y). [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Check if antecedent ⇒ consequent (x ⇒ y).
+[:running:] [:vhs:] [:package:] [:moon:] [:ledger:] [:newspaper:] [:blue_book:]
+> Similar: [imply], [nimply].<br>
+> Similar: [imply], [eq].
 
-```javascript
-boolean.imp(x, y);
-// x: antecedent
-// y: consequent
+<br>
+
+```java
+boolean.imp(a, b);
+// a: antecedent
+// b: consequent
 ```
 
-```javascript
+```java
 const boolean = require('extra-boolean');
 
 boolean.imp(false, false);
@@ -22,14 +27,24 @@ boolean.imp(true, false);
 // false
 ```
 
-### references
+<br>
+<br>
 
-- [Boolean opeartors: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
+
+## References
+
+- [Boolean operators: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/boolean.htm)
 - [Imp operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/imp-operator)
+- [IMPLY gate](https://en.wikipedia.org/wiki/IMPLY_gate)
+- [Material conditional](https://en.wikipedia.org/wiki/Material_conditional)
 
-[=>]: https://en.wikipedia.org/wiki/Material_conditional
-[:running:]: https://npm.runkit.com/@extra-boolean/imp
-[:vhs:]: https://asciinema.org/a/337223
-[:package:]: https://www.npmjs.com/package/@extra-boolean/imp
-[:moon:]: https://www.npmjs.com/package/@extra-boolean/imp.min
-[:ledger:]: https://unpkg.com/@extra-boolean/imp/
+[:running:]: https://npm.runkit.com/@extra-boolean/xor
+[:package:]: https://www.npmjs.com/package/@extra-boolean/xor
+[:moon:]: https://www.npmjs.com/package/@extra-boolean/xor.min
+[:ledger:]: https://unpkg.com/@extra-boolean/xor/
+[:newspaper:]: https://nodef.github.io/extra-boolean/io/github/nodef/boolean.html#imp(boolean,boolean)
+[:blue_book:]: https://github.com/nodef/extra-boolean/wiki/imp
+
+[imply]: https://github.com/nodef/extra-boolean/wiki/imply
+[eq]: https://github.com/nodef/extra-boolean/wiki/eq
+[nimply]: https://github.com/nodef/extra-boolean/wiki/nimply

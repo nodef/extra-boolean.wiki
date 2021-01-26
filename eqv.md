@@ -1,12 +1,16 @@
-Checks if antecedent <=> consequent (x <=> y). [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Check if antecedent ⇔ consequent (x ⇔ y).
+[:running:] [:vhs:] [:package:] [:moon:] [:ledger:] [:newspaper:] [:blue_book:]
+> Similar: [imply], [eq].
 
-```javascript
-boolean.eqv(x, y);
-// x: antecedent
-// y: consequent
+<br>
+
+```java
+boolean.eqv(a, b);
+// a: antecedent
+// b: consequent
 ```
 
-```javascript
+```java
 const boolean = require('extra-boolean');
 
 boolean.eqv(false, false);
@@ -22,14 +26,23 @@ boolean.eqv(true, false);
 // false
 ```
 
-### references
+<br>
+<br>
 
-- [Boolean opeartors: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
+
+## References
+
+- [Boolean operators: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/boolean.htm)
 - [Eqv operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/eqv-operator)
+- [Logical biconditional]: https://en.wikipedia.org/wiki/Logical_biconditional
+- [Logical equality](https://en.wikipedia.org/wiki/Logical_equality)
 
-[<=>]: https://en.wikipedia.org/wiki/Logical_biconditional
-[:running:]: https://npm.runkit.com/@extra-boolean/eqv
-[:vhs:]: https://asciinema.org/a/337222
-[:package:]: https://www.npmjs.com/package/@extra-boolean/eqv
-[:moon:]: https://www.npmjs.com/package/@extra-boolean/eqv.min
-[:ledger:]: https://unpkg.com/@extra-boolean/eqv/
+[:running:]: https://npm.runkit.com/@extra-boolean/xor
+[:package:]: https://www.npmjs.com/package/@extra-boolean/xor
+[:moon:]: https://www.npmjs.com/package/@extra-boolean/xor.min
+[:ledger:]: https://unpkg.com/@extra-boolean/xor/
+[:newspaper:]: https://nodef.github.io/extra-boolean/io/github/nodef/boolean.html#eqv(boolean,boolean)
+[:blue_book:]: https://github.com/nodef/extra-boolean/wiki/eqv
+
+[imply]: https://github.com/nodef/extra-boolean/wiki/imply
+[eq]: https://github.com/nodef/extra-boolean/wiki/eq
