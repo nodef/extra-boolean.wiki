@@ -1,12 +1,9 @@
-Converts string to boolean.
-[:running:] [:vhs:] [:package:] [:moon:] [:ledger:] [:newspaper:] [:blue_book:]
+Convert string to boolean.
 
 <br>
 
 ```java
-boolean.parse(s)
-// s: a string
-```
+boolean. [:package:] [:smiley_cat:] [:running:] [:moon:] [:ledger:] [:newspaper:] [:blue_book:]
 
 ```java
 const boolean = require('extra-boolean');
@@ -31,9 +28,11 @@ boolean.parse("disabled");
 - [boolean: @thenativeweb](https://www.npmjs.com/package/boolean)
 - [normalize-bool: @watson](https://www.npmjs.com/package/normalize-bool)
 
-[:running:]: https://npm.runkit.com/@extra-boolean/xor
-[:package:]: https://www.npmjs.com/package/@extra-boolean/xor
-[:moon:]: https://www.npmjs.com/package/@extra-boolean/xor.min
-[:ledger:]: https://unpkg.com/@extra-boolean/xor/
-[:newspaper:]: https://nodef.github.io/extra-boolean/io/github/nodef/boolean.html#parse(java.lang.String)
-[:blue_book:]: https://github.com/nodef/extra-boolean/wiki/parse
+[:vhs:]: https://github.com/nodef/extra-boolean/wiki/:vhs:
+[:package:]: https://www.npmjs.com/package/extra-boolean
+[:smiley_cat:]: https://www.npmjs.com/package/extra-boolean
+[:running:]: https://npm.runkit.com/extra-boolean
+[:moon:]: https://www.npmjs.com/package/extra-boolean.min
+[:ledger:]: https://unpkg.com/extra-boolean/
+[:newspaper:]: https://nodef.github.io/extra-boolean/
+[:blue_book:]: https://github.com/nodef/extra-boolean/wiki/

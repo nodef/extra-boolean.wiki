@@ -1,27 +1,15 @@
-Checks if value is [boolean]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if value is [boolean].
 
 ```javascript
-boolean.is(v);
-// v: a value
-```
-
-```javascript
-const boolean = require('extra-boolean');
-
-boolean.is(false);
-// true
-
-boolean.is(0);
-// false
-
-boolean.is('1');
-// false
-```
+boolean. [:package:] [:smiley_cat:] [:running:] [:moon:] [:ledger:] [:newspaper:] [:blue_book:]
 
 [boolean]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean
 
-[:running:]: https://npm.runkit.com/@extra-boolean/is
 [:vhs:]: https://asciinema.org/a/337224
-[:package:]: https://www.npmjs.com/package/@extra-boolean/is
-[:moon:]: https://www.npmjs.com/package/@extra-boolean/is.min
-[:ledger:]: https://unpkg.com/@extra-boolean/is/
+[:package:]: https://www.npmjs.com/package/extra-boolean
+[:smiley_cat:]: https://www.npmjs.com/package/extra-boolean
+[:running:]: https://npm.runkit.com/extra-boolean
+[:moon:]: https://www.npmjs.com/package/extra-boolean.min
+[:ledger:]: https://unpkg.com/extra-boolean/
+[:newspaper:]: https://nodef.github.io/extra-boolean/
+[:blue_book:]: https://github.com/nodef/extra-boolean/wiki/

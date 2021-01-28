@@ -1,15 +1,9 @@
-Check if antecedent ⇒ consequent (x ⇒ y).
-[:running:] [:vhs:] [:package:] [:moon:] [:ledger:] [:newspaper:] [:blue_book:]
-> Similar: [imply], [nimply].<br>
-> Similar: [imply], [eq].
+Check if antecedent ⇒ consequent (a ⇒ b).
 
 <br>
 
 ```java
-boolean.imply(a, b);
-// a: antecedent
-// b: consequent
-```
+boolean. [:package:] [:smiley_cat:] [:running:] [:moon:] [:ledger:] [:newspaper:] [:blue_book:]
 
 ```java
 const boolean = require('extra-boolean');
@@ -38,13 +32,15 @@ boolean.imply(true, false);
 - [IMPLY gate](https://en.wikipedia.org/wiki/IMPLY_gate)
 - [Material conditional](https://en.wikipedia.org/wiki/Material_conditional)
 
-[:running:]: https://npm.runkit.com/@extra-boolean/xor
-[:package:]: https://www.npmjs.com/package/@extra-boolean/xor
-[:moon:]: https://www.npmjs.com/package/@extra-boolean/xor.min
-[:ledger:]: https://unpkg.com/@extra-boolean/xor/
-[:newspaper:]: https://nodef.github.io/extra-boolean/io/github/nodef/boolean.html#imply(boolean,boolean)
-[:blue_book:]: https://github.com/nodef/extra-boolean/wiki/imply
 
 [imply]: https://github.com/nodef/extra-boolean/wiki/imply
 [eq]: https://github.com/nodef/extra-boolean/wiki/eq
 [nimply]: https://github.com/nodef/extra-boolean/wiki/nimply
+[:vhs:]: https://github.com/nodef/extra-boolean/wiki/:vhs:
+[:package:]: https://www.npmjs.com/package/extra-boolean
+[:smiley_cat:]: https://www.npmjs.com/package/extra-boolean
+[:running:]: https://npm.runkit.com/extra-boolean
+[:moon:]: https://www.npmjs.com/package/extra-boolean.min
+[:ledger:]: https://unpkg.com/extra-boolean/
+[:newspaper:]: https://nodef.github.io/extra-boolean/
+[:blue_book:]: https://github.com/nodef/extra-boolean/wiki/

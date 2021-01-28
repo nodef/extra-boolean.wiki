@@ -1,14 +1,9 @@
 Count no. of true values.
-[:running:] [:vhs:] [:package:] [:moon:] [:ledger:] [:newspaper:] [:blue_book:]
-> Can be used to implement one-hot / one-cold detector.
 
 <br>
 
 ```java
-boolean.count(a, b, ...)
-// a: 1st boolean
-// b: 2nd boolean
-```
+boolean.count(a, b, ... [:package:] [:smiley_cat:] [:running:] [:moon:] [:ledger:] [:newspaper:] [:blue_book:]
 
 ```java
 const boolean = require('extra-boolean');
@@ -37,9 +32,11 @@ boolean.count(false, true, false, false);
 - [count-bits: @DenQ](https://www.npmjs.com/package/count-bits)
 - [popcnt32: @emilbayes](https://www.npmjs.com/package/popcnt32)
 
-[:running:]: https://npm.runkit.com/@extra-boolean/xor
-[:package:]: https://www.npmjs.com/package/@extra-boolean/xor
-[:moon:]: https://www.npmjs.com/package/@extra-boolean/xor.min
-[:ledger:]: https://unpkg.com/@extra-boolean/xor/
-[:newspaper:]: https://nodef.github.io/extra-boolean/io/github/nodef/boolean.html#count(boolean,boolean)
-[:blue_book:]: https://github.com/nodef/extra-boolean/wiki/count
+[:vhs:]: https://github.com/nodef/extra-boolean/wiki/:vhs:
+[:package:]: https://www.npmjs.com/package/extra-boolean
+[:smiley_cat:]: https://www.npmjs.com/package/extra-boolean
+[:running:]: https://npm.runkit.com/extra-boolean
+[:moon:]: https://www.npmjs.com/package/extra-boolean.min
+[:ledger:]: https://unpkg.com/extra-boolean/
+[:newspaper:]: https://nodef.github.io/extra-boolean/
+[:blue_book:]: https://github.com/nodef/extra-boolean/wiki/

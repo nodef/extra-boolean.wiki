@@ -1,15 +1,9 @@
 Check if even no. of values are true.
-[:running:] [:vhs:] [:package:] [:moon:] [:ledger:] [:newspaper:] [:blue_book:]
-> Similar: [xor], [xnor].<br>
-> Similar: [and], [or], [not], [xor].
 
 <br>
 
 ```java
-boolean.xnor(a, b, ...)
-// a: 1st boolean
-// b: 2nd boolean
-```
+boolean.xnor(a, b, ... [:package:] [:smiley_cat:] [:running:] [:moon:] [:ledger:] [:newspaper:] [:blue_book:]
 
 ```java
 const boolean = require('extra-boolean');
@@ -37,15 +31,17 @@ boolean.xnor(true, true, true, false);
 - [Xor operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/xor-operator)
 - [XNOR gate](https://en.wikipedia.org/wiki/XNOR_gate)
 
-[:running:]: https://npm.runkit.com/@extra-boolean/xor
-[:package:]: https://www.npmjs.com/package/@extra-boolean/xor
-[:moon:]: https://www.npmjs.com/package/@extra-boolean/xor.min
-[:ledger:]: https://unpkg.com/@extra-boolean/xor/
-[:newspaper:]: https://nodef.github.io/extra-boolean/io/github/nodef/boolean.html#xnor(boolean,boolean)
-[:blue_book:]: https://github.com/nodef/extra-boolean/wiki/xnor
 
 [and]: https://github.com/nodef/extra-boolean/wiki/and
 [or]: https://github.com/nodef/extra-boolean/wiki/or
 [not]: https://github.com/nodef/extra-boolean/wiki/not
 [xor]: https://github.com/nodef/extra-boolean/wiki/xor
 [xnor]: https://github.com/nodef/extra-boolean/wiki/xnor
+[:vhs:]: https://github.com/nodef/extra-boolean/wiki/:vhs:
+[:package:]: https://www.npmjs.com/package/extra-boolean
+[:smiley_cat:]: https://www.npmjs.com/package/extra-boolean
+[:running:]: https://npm.runkit.com/extra-boolean
+[:moon:]: https://www.npmjs.com/package/extra-boolean.min
+[:ledger:]: https://unpkg.com/extra-boolean/
+[:newspaper:]: https://nodef.github.io/extra-boolean/
+[:blue_book:]: https://github.com/nodef/extra-boolean/wiki/

@@ -1,14 +1,9 @@
-Check if antecedent ⇔ consequent (x ⇔ y).
-[:running:] [:vhs:] [:package:] [:moon:] [:ledger:] [:newspaper:] [:blue_book:]
-> Similar: [imply], [eq].
+Check if antecedent ⇔ consequent (a ⇔ b).
 
 <br>
 
 ```java
-boolean.eq(a, b)
-// a: antecedent
-// b: consequent
-```
+boolean. [:package:] [:smiley_cat:] [:running:] [:moon:] [:ledger:] [:newspaper:] [:blue_book:]
 
 ```java
 const boolean = require('extra-boolean');
@@ -37,12 +32,14 @@ boolean.eq(true, false);
 - [Logical biconditional]: https://en.wikipedia.org/wiki/Logical_biconditional
 - [Logical equality](https://en.wikipedia.org/wiki/Logical_equality)
 
-[:running:]: https://npm.runkit.com/@extra-boolean/xor
-[:package:]: https://www.npmjs.com/package/@extra-boolean/xor
-[:moon:]: https://www.npmjs.com/package/@extra-boolean/xor.min
-[:ledger:]: https://unpkg.com/@extra-boolean/xor/
-[:newspaper:]: https://nodef.github.io/extra-boolean/io/github/nodef/boolean.html#eq(boolean,boolean)
-[:blue_book:]: https://github.com/nodef/extra-boolean/wiki/eq
 
 [imply]: https://github.com/nodef/extra-boolean/wiki/imply
 [eq]: https://github.com/nodef/extra-boolean/wiki/eq
+[:vhs:]: https://github.com/nodef/extra-boolean/wiki/:vhs:
+[:package:]: https://www.npmjs.com/package/extra-boolean
+[:smiley_cat:]: https://www.npmjs.com/package/extra-boolean
+[:running:]: https://npm.runkit.com/extra-boolean
+[:moon:]: https://www.npmjs.com/package/extra-boolean.min
+[:ledger:]: https://unpkg.com/extra-boolean/
+[:newspaper:]: https://nodef.github.io/extra-boolean/
+[:blue_book:]: https://github.com/nodef/extra-boolean/wiki/
