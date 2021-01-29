@@ -3,7 +3,8 @@ Check if odd no. of values are true.
 <br>
 
 ```java
-boolean.xor(a, b, ... [:package:] [:smiley_cat:] [:running:] [:moon:] [:ledger:] [:newspaper:] [:blue_book:]
+boolean.xor(a, b, ...)
+```
 
 ```java
 const boolean = require('extra-boolean');

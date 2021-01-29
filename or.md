@@ -3,7 +3,8 @@ Check if any value is true.
 <br>
 
 ```java
-boolean.or(a, b, ... [:package:] [:smiley_cat:] [:running:] [:moon:] [:ledger:] [:newspaper:] [:blue_book:]
+boolean.or(a, b, ...)
+```
 
 ```java
 const boolean = require('extra-boolean');

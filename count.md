@@ -3,7 +3,8 @@ Count no. of true values.
 <br>
 
 ```java
-boolean.count(a, b, ... [:package:] [:smiley_cat:] [:running:] [:moon:] [:ledger:] [:newspaper:] [:blue_book:]
+boolean.count(a, b, ...)
+```
 
 ```java
 const boolean = require('extra-boolean');

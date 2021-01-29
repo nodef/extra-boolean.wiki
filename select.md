@@ -3,7 +3,8 @@ Check if ith value is true.
 <br>
 
 ```java
-boolean.select(i, a, b, ... [:package:] [:smiley_cat:] [:running:] [:moon:] [:ledger:] [:newspaper:] [:blue_book:]
+boolean.select(i, a, b, ...)
+```
 
 ```java
 const boolean = require('extra-boolean');

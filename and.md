@@ -3,7 +3,8 @@ Check if all values are true.
 <br>
 
 ```java
-boolean.and(a, b, ... [:package:] [:smiley_cat:] [:running:] [:moon:] [:ledger:] [:newspaper:] [:blue_book:]
+boolean.and(a, b, ...)
+```
 
 ```java
 const boolean = require('extra-boolean');

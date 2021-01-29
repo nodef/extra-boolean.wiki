@@ -3,7 +3,8 @@ Check if all values are false.
 <br>
 
 ```java
-boolean.nor(a, b, ... [:package:] [:smiley_cat:] [:running:] [:moon:] [:ledger:] [:newspaper:] [:blue_book:]
+boolean.nor(a, b, ...)
+```
 
 ```java
 const boolean = require('extra-boolean');

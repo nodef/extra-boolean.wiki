@@ -3,7 +3,8 @@ Check if value is false.
 <br>
 
 ```java
-boolean. [:package:] [:smiley_cat:] [:running:] [:moon:] [:ledger:] [:newspaper:] [:blue_book:]
+boolean.xor(a, b, ...)
+```
 
 ```java
 const boolean = require('extra-boolean');

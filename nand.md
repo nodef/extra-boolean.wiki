@@ -3,7 +3,8 @@ Check if any value is false.
 <br>
 
 ```java
-boolean.nand(a, b, ... [:package:] [:smiley_cat:] [:running:] [:moon:] [:ledger:] [:newspaper:] [:blue_book:]
+boolean.nand(a, b, ...)
+```
 
 ```java
 const boolean = require('extra-boolean');
