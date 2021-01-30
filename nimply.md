@@ -3,7 +3,9 @@ Check if antecedent ⇏ consequent (a ⇏ b).
 <br>
 
 ```javascript
-boolean.xor(a, b, ...)
+boolean.nimply(a, b);
+// a: antecedent
+// b: consequent
 ```
 
 ```javascript
@@ -37,10 +39,11 @@ boolean.nimply(false, false);
 [eq]: https://github.com/nodef/extra-boolean/wiki/eq
 [nimply]: https://github.com/nodef/extra-boolean/wiki/nimply
 [:vhs:]: https://github.com/nodef/extra-boolean/wiki/:vhs:
-[:package:]: https://www.npmjs.com/package/extra-boolean
-[:smiley_cat:]: https://www.npmjs.com/package/extra-boolean
-[:running:]: https://npm.runkit.com/extra-boolean
-[:moon:]: https://www.npmjs.com/package/extra-boolean.min
 [:ledger:]: https://unpkg.com/extra-boolean/
 [:newspaper:]: https://nodef.github.io/extra-boolean/
 [:blue_book:]: https://github.com/nodef/extra-boolean/wiki/
+[:package:]: https://www.npmjs.com/package/@extra-boolean/nimply
+[:smiley_cat:]: https://www.npmjs.com/package/@extra-boolean/nimply
+[:running:]: https://npm.runkit.com/@extra-boolean/nimply
+[:moon:]: https://www.npmjs.com/package/@extra-boolean/nimply.min
+[:scroll:]: https://unpkg.com/@extra-boolean/nimply/

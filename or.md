@@ -1,9 +1,17 @@
-Check if any value is true.
+Check if any value is true. [:package:] [:smiley_cat:] [:running:] [:moon:] [:scroll:] [:newspaper:] [:blue_book:]
 
 <br>
 
 ```javascript
-boolean.or(a, b, ...)
+boolean.or([a], [b], [c], [d], [e], [f], [g], [h]);
+// a: 1st boolean
+// b: 2nd boolean
+// c: 3rd boolean
+// d: 4th boolean
+// e: 5th boolean
+// f: 6th boolean
+// g: 7th boolean
+// h: 8th boolean
 ```
 
 ```javascript
@@ -40,10 +48,11 @@ boolean.or(false, false, false, false);
 [xor]: https://github.com/nodef/extra-boolean/wiki/xor
 [nor]: https://github.com/nodef/extra-boolean/wiki/nor
 [:vhs:]: https://github.com/nodef/extra-boolean/wiki/:vhs:
-[:package:]: https://www.npmjs.com/package/extra-boolean
-[:smiley_cat:]: https://www.npmjs.com/package/extra-boolean
-[:running:]: https://npm.runkit.com/extra-boolean
-[:moon:]: https://www.npmjs.com/package/extra-boolean.min
 [:ledger:]: https://unpkg.com/extra-boolean/
 [:newspaper:]: https://nodef.github.io/extra-boolean/
 [:blue_book:]: https://github.com/nodef/extra-boolean/wiki/
+[:package:]: https://www.npmjs.com/package/@extra-boolean/or
+[:smiley_cat:]: https://www.npmjs.com/package/@extra-boolean/or
+[:running:]: https://npm.runkit.com/@extra-boolean/or
+[:moon:]: https://www.npmjs.com/package/@extra-boolean/or.min
+[:scroll:]: https://unpkg.com/@extra-boolean/or/

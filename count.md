@@ -1,9 +1,17 @@
-Count no. of true values.
+Count no. of true values. [:package:] [:smiley_cat:] [:running:] [:moon:] [:scroll:] [:newspaper:] [:blue_book:]
 
 <br>
 
 ```javascript
-boolean.count(a, b, ...)
+boolean.count([a], [b], [c], [d], [e], [f], [g], [h]);
+// a: 1st boolean
+// b: 2nd boolean
+// c: 3rd boolean
+// d: 4th boolean
+// e: 5th boolean
+// f: 6th boolean
+// g: 7th boolean
+// h: 8th boolean
 ```
 
 ```javascript
@@ -34,10 +42,11 @@ boolean.count(false, true, false, false);
 - [popcnt32: @emilbayes](https://www.npmjs.com/package/popcnt32)
 
 [:vhs:]: https://github.com/nodef/extra-boolean/wiki/:vhs:
-[:package:]: https://www.npmjs.com/package/extra-boolean
-[:smiley_cat:]: https://www.npmjs.com/package/extra-boolean
-[:running:]: https://npm.runkit.com/extra-boolean
-[:moon:]: https://www.npmjs.com/package/extra-boolean.min
 [:ledger:]: https://unpkg.com/extra-boolean/
 [:newspaper:]: https://nodef.github.io/extra-boolean/
 [:blue_book:]: https://github.com/nodef/extra-boolean/wiki/
+[:package:]: https://www.npmjs.com/package/@extra-boolean/count
+[:smiley_cat:]: https://www.npmjs.com/package/@extra-boolean/count
+[:running:]: https://npm.runkit.com/@extra-boolean/count
+[:moon:]: https://www.npmjs.com/package/@extra-boolean/count.min
+[:scroll:]: https://unpkg.com/@extra-boolean/count/

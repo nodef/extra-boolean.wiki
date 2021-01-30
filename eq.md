@@ -3,7 +3,9 @@ Check if antecedent ⇔ consequent (a ⇔ b).
 <br>
 
 ```javascript
-boolean.xor(a, b, ...)
+boolean.eq(a, b);
+// a: antecedent
+// b: consequent
 ```
 
 ```javascript
@@ -37,10 +39,11 @@ boolean.eq(true, false);
 [imply]: https://github.com/nodef/extra-boolean/wiki/imply
 [eq]: https://github.com/nodef/extra-boolean/wiki/eq
 [:vhs:]: https://github.com/nodef/extra-boolean/wiki/:vhs:
-[:package:]: https://www.npmjs.com/package/extra-boolean
-[:smiley_cat:]: https://www.npmjs.com/package/extra-boolean
-[:running:]: https://npm.runkit.com/extra-boolean
-[:moon:]: https://www.npmjs.com/package/extra-boolean.min
 [:ledger:]: https://unpkg.com/extra-boolean/
 [:newspaper:]: https://nodef.github.io/extra-boolean/
 [:blue_book:]: https://github.com/nodef/extra-boolean/wiki/
+[:package:]: https://www.npmjs.com/package/@extra-boolean/eq
+[:smiley_cat:]: https://www.npmjs.com/package/@extra-boolean/eq
+[:running:]: https://npm.runkit.com/@extra-boolean/eq
+[:moon:]: https://www.npmjs.com/package/@extra-boolean/eq.min
+[:scroll:]: https://unpkg.com/@extra-boolean/eq/

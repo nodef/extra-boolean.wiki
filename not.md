@@ -1,9 +1,10 @@
-Check if value is false.
+Check if value is false. [:package:] [:smiley_cat:] [:running:] [:moon:] [:scroll:] [:newspaper:] [:blue_book:]
 
 <br>
 
 ```javascript
-boolean.xor(a, b, ...)
+boolean.not(a);
+// a: a boolean
 ```
 
 ```javascript
@@ -33,10 +34,11 @@ boolean.not(true);
 [not]: https://github.com/nodef/extra-boolean/wiki/not
 [xor]: https://github.com/nodef/extra-boolean/wiki/xor
 [:vhs:]: https://github.com/nodef/extra-boolean/wiki/:vhs:
-[:package:]: https://www.npmjs.com/package/extra-boolean
-[:smiley_cat:]: https://www.npmjs.com/package/extra-boolean
-[:running:]: https://npm.runkit.com/extra-boolean
-[:moon:]: https://www.npmjs.com/package/extra-boolean.min
 [:ledger:]: https://unpkg.com/extra-boolean/
 [:newspaper:]: https://nodef.github.io/extra-boolean/
 [:blue_book:]: https://github.com/nodef/extra-boolean/wiki/
+[:package:]: https://www.npmjs.com/package/@extra-boolean/not
+[:smiley_cat:]: https://www.npmjs.com/package/@extra-boolean/not
+[:running:]: https://npm.runkit.com/@extra-boolean/not
+[:moon:]: https://www.npmjs.com/package/@extra-boolean/not.min
+[:scroll:]: https://unpkg.com/@extra-boolean/not/

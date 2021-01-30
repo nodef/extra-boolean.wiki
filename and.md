@@ -1,9 +1,17 @@
-Check if all values are true.
+Check if all values are true. [:package:] [:smiley_cat:] [:running:] [:moon:] [:scroll:] [:newspaper:] [:blue_book:]
 
 <br>
 
 ```javascript
-boolean.and(a, b, ...)
+boolean.and([a], [b], [c], [d], [e], [f], [g], [h]);
+// a: 1st boolean
+// b: 2nd boolean
+// c: 3rd boolean
+// d: 4th boolean
+// e: 5th boolean
+// f: 6th boolean
+// g: 7th boolean
+// h: 8th boolean
 ```
 
 ```javascript
@@ -40,10 +48,11 @@ boolean.and(true, false, true, true);
 [xor]: https://github.com/nodef/extra-boolean/wiki/xor
 [nand]: https://github.com/nodef/extra-boolean/wiki/nand
 [:vhs:]: https://github.com/nodef/extra-boolean/wiki/:vhs:
-[:package:]: https://www.npmjs.com/package/extra-boolean
-[:smiley_cat:]: https://www.npmjs.com/package/extra-boolean
-[:running:]: https://npm.runkit.com/extra-boolean
-[:moon:]: https://www.npmjs.com/package/extra-boolean.min
 [:ledger:]: https://unpkg.com/extra-boolean/
 [:newspaper:]: https://nodef.github.io/extra-boolean/
 [:blue_book:]: https://github.com/nodef/extra-boolean/wiki/
+[:package:]: https://www.npmjs.com/package/@extra-boolean/and
+[:smiley_cat:]: https://www.npmjs.com/package/@extra-boolean/and
+[:running:]: https://npm.runkit.com/@extra-boolean/and
+[:moon:]: https://www.npmjs.com/package/@extra-boolean/and.min
+[:scroll:]: https://unpkg.com/@extra-boolean/and/

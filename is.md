@@ -1,9 +1,10 @@
-Check if antecedent ⇒ consequent (a ⇒ b).
+Checks if value is boolean. [:package:] [:smiley_cat:] [:running:] [:moon:] [:scroll:] [:newspaper:] [:blue_book:]
 
 <br>
 
 ```javascript
-boolean.xor(a, b, ...)
+boolean.is(v);
+// v: a value
 ```
 
 ```javascript
@@ -38,10 +39,11 @@ boolean.imply(true, false);
 [eq]: https://github.com/nodef/extra-boolean/wiki/eq
 [nimply]: https://github.com/nodef/extra-boolean/wiki/nimply
 [:vhs:]: https://github.com/nodef/extra-boolean/wiki/:vhs:
-[:package:]: https://www.npmjs.com/package/extra-boolean
-[:smiley_cat:]: https://www.npmjs.com/package/extra-boolean
-[:running:]: https://npm.runkit.com/extra-boolean
-[:moon:]: https://www.npmjs.com/package/extra-boolean.min
 [:ledger:]: https://unpkg.com/extra-boolean/
 [:newspaper:]: https://nodef.github.io/extra-boolean/
 [:blue_book:]: https://github.com/nodef/extra-boolean/wiki/
+[:package:]: https://www.npmjs.com/package/@extra-boolean/is
+[:smiley_cat:]: https://www.npmjs.com/package/@extra-boolean/is
+[:running:]: https://npm.runkit.com/@extra-boolean/is
+[:moon:]: https://www.npmjs.com/package/@extra-boolean/is.min
+[:scroll:]: https://unpkg.com/@extra-boolean/is/
