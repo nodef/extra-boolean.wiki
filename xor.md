@@ -1,4 +1,12 @@
-Check if odd no. of values are true. [:package:] [:smiley_cat:] [:running:] [:moon:] [:scroll:] [:newspaper:] [:blue_book:]
+Check if odd no. of values are true.
+[:package:](https://www.npmjs.com/package/@extra-boolean/xor)
+[:smiley_cat:](https://www.npmjs.com/package/@extra-boolean/xor)
+[:running:](https://npm.runkit.com/@extra-boolean/xor)
+[:vhs:](https://github.com/nodef/extra-boolean/wiki/:vhs:)
+[:moon:](https://www.npmjs.com/package/@extra-boolean/xor.min)
+[:scroll:](https://unpkg.com/@extra-boolean/xor/)
+[:newspaper:](https://nodef.github.io/extra-boolean/)
+[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
 
 <br>
 
@@ -40,19 +48,3 @@ boolean.xor(true, true, true, true);
 - [Xor operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/xor-operator)
 - [XOR gate](https://en.wikipedia.org/wiki/XOR_gate)
 - [Exclusive or](https://en.wikipedia.org/wiki/Exclusive_or)
-
-
-[and]: https://github.com/nodef/extra-boolean/wiki/and
-[or]: https://github.com/nodef/extra-boolean/wiki/or
-[not]: https://github.com/nodef/extra-boolean/wiki/not
-[xor]: https://github.com/nodef/extra-boolean/wiki/xor
-[xnor]: https://github.com/nodef/extra-boolean/wiki/xnor
-[:vhs:]: https://github.com/nodef/extra-boolean/wiki/:vhs:
-[:ledger:]: https://unpkg.com/extra-boolean/
-[:newspaper:]: https://nodef.github.io/extra-boolean/
-[:blue_book:]: https://github.com/nodef/extra-boolean/wiki/
-[:package:]: https://www.npmjs.com/package/@extra-boolean/xor
-[:smiley_cat:]: https://www.npmjs.com/package/@extra-boolean/xor
-[:running:]: https://npm.runkit.com/@extra-boolean/xor
-[:moon:]: https://www.npmjs.com/package/@extra-boolean/xor.min
-[:scroll:]: https://unpkg.com/@extra-boolean/xor/

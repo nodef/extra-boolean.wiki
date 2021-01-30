@@ -1,4 +1,12 @@
-Check if ith value is true. [:package:] [:smiley_cat:] [:running:] [:moon:] [:scroll:] [:newspaper:] [:blue_book:]
+Check if ith value is true.
+[:package:](https://www.npmjs.com/package/@extra-boolean/select)
+[:smiley_cat:](https://www.npmjs.com/package/@extra-boolean/select)
+[:running:](https://npm.runkit.com/@extra-boolean/select)
+[:vhs:](https://github.com/nodef/extra-boolean/wiki/:vhs:)
+[:moon:](https://www.npmjs.com/package/@extra-boolean/select.min)
+[:scroll:](https://unpkg.com/@extra-boolean/select/)
+[:newspaper:](https://nodef.github.io/extra-boolean/)
+[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
 
 <br>
 
@@ -39,13 +47,3 @@ boolean.select(2, true, true, false, false);
 
 - [mux: @thi.ng/dlogic](https://docs.thi.ng/umbrella/dlogic/modules.html#mux)
 - [Multiplexer](https://en.wikipedia.org/wiki/Multiplexer)
-
-[:vhs:]: https://github.com/nodef/extra-boolean/wiki/:vhs:
-[:ledger:]: https://unpkg.com/extra-boolean/
-[:newspaper:]: https://nodef.github.io/extra-boolean/
-[:blue_book:]: https://github.com/nodef/extra-boolean/wiki/
-[:package:]: https://www.npmjs.com/package/@extra-boolean/select
-[:smiley_cat:]: https://www.npmjs.com/package/@extra-boolean/select
-[:running:]: https://npm.runkit.com/@extra-boolean/select
-[:moon:]: https://www.npmjs.com/package/@extra-boolean/select.min
-[:scroll:]: https://unpkg.com/@extra-boolean/select/

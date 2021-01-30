@@ -1,4 +1,12 @@
-Convert string to boolean. [:package:] [:smiley_cat:] [:running:] [:moon:] [:scroll:] [:newspaper:] [:blue_book:]
+Convert string to boolean.
+[:package:](https://www.npmjs.com/package/@extra-boolean/parse)
+[:smiley_cat:](https://www.npmjs.com/package/@extra-boolean/parse)
+[:running:](https://npm.runkit.com/@extra-boolean/parse)
+[:vhs:](https://github.com/nodef/extra-boolean/wiki/:vhs:)
+[:moon:](https://www.npmjs.com/package/@extra-boolean/parse.min)
+[:scroll:](https://unpkg.com/@extra-boolean/parse/)
+[:newspaper:](https://nodef.github.io/extra-boolean/)
+[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
 
 <br>
 
@@ -29,13 +37,3 @@ boolean.parse("disabled");
 
 - [boolean: @thenativeweb](https://www.npmjs.com/package/boolean)
 - [normalize-bool: @watson](https://www.npmjs.com/package/normalize-bool)
-
-[:vhs:]: https://github.com/nodef/extra-boolean/wiki/:vhs:
-[:ledger:]: https://unpkg.com/extra-boolean/
-[:newspaper:]: https://nodef.github.io/extra-boolean/
-[:blue_book:]: https://github.com/nodef/extra-boolean/wiki/
-[:package:]: https://www.npmjs.com/package/@extra-boolean/parse
-[:smiley_cat:]: https://www.npmjs.com/package/@extra-boolean/parse
-[:running:]: https://npm.runkit.com/@extra-boolean/parse
-[:moon:]: https://www.npmjs.com/package/@extra-boolean/parse.min
-[:scroll:]: https://unpkg.com/@extra-boolean/parse/

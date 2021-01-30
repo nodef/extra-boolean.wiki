@@ -1,4 +1,12 @@
 Check if antecedent ⇔ consequent (a ⇔ b).
+[:package:](https://www.npmjs.com/package/@extra-boolean/eqv)
+[:smiley_cat:](https://www.npmjs.com/package/@extra-boolean/eqv)
+[:running:](https://npm.runkit.com/@extra-boolean/eqv)
+[:vhs:](https://github.com/nodef/extra-boolean/wiki/:vhs:)
+[:moon:](https://www.npmjs.com/package/@extra-boolean/eqv.min)
+[:scroll:](https://unpkg.com/@extra-boolean/eqv/)
+[:newspaper:](https://nodef.github.io/extra-boolean/)
+[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
 
 <br>
 
@@ -34,16 +42,3 @@ boolean.eqv(true, false);
 - [Eqv operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/eqv-operator)
 - [Logical biconditional](https://en.wikipedia.org/wiki/Logical_biconditional)
 - [Logical equality](https://en.wikipedia.org/wiki/Logical_equality)
-
-
-[imply]: https://github.com/nodef/extra-boolean/wiki/imply
-[eq]: https://github.com/nodef/extra-boolean/wiki/eq
-[:vhs:]: https://github.com/nodef/extra-boolean/wiki/:vhs:
-[:ledger:]: https://unpkg.com/extra-boolean/
-[:newspaper:]: https://nodef.github.io/extra-boolean/
-[:blue_book:]: https://github.com/nodef/extra-boolean/wiki/
-[:package:]: https://www.npmjs.com/package/@extra-boolean/eqv
-[:smiley_cat:]: https://www.npmjs.com/package/@extra-boolean/eqv
-[:running:]: https://npm.runkit.com/@extra-boolean/eqv
-[:moon:]: https://www.npmjs.com/package/@extra-boolean/eqv.min
-[:scroll:]: https://unpkg.com/@extra-boolean/eqv/

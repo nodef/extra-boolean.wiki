@@ -1,4 +1,12 @@
-Count no. of true values. [:package:] [:smiley_cat:] [:running:] [:moon:] [:scroll:] [:newspaper:] [:blue_book:]
+Count no. of true values.
+[:package:](https://www.npmjs.com/package/@extra-boolean/count)
+[:smiley_cat:](https://www.npmjs.com/package/@extra-boolean/count)
+[:running:](https://npm.runkit.com/@extra-boolean/count)
+[:vhs:](https://github.com/nodef/extra-boolean/wiki/:vhs:)
+[:moon:](https://www.npmjs.com/package/@extra-boolean/count.min)
+[:scroll:](https://unpkg.com/@extra-boolean/count/)
+[:newspaper:](https://nodef.github.io/extra-boolean/)
+[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
 
 <br>
 
@@ -40,13 +48,3 @@ boolean.count(false, true, false, false);
 - [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)
 - [count-bits: @DenQ](https://www.npmjs.com/package/count-bits)
 - [popcnt32: @emilbayes](https://www.npmjs.com/package/popcnt32)
-
-[:vhs:]: https://github.com/nodef/extra-boolean/wiki/:vhs:
-[:ledger:]: https://unpkg.com/extra-boolean/
-[:newspaper:]: https://nodef.github.io/extra-boolean/
-[:blue_book:]: https://github.com/nodef/extra-boolean/wiki/
-[:package:]: https://www.npmjs.com/package/@extra-boolean/count
-[:smiley_cat:]: https://www.npmjs.com/package/@extra-boolean/count
-[:running:]: https://npm.runkit.com/@extra-boolean/count
-[:moon:]: https://www.npmjs.com/package/@extra-boolean/count.min
-[:scroll:]: https://unpkg.com/@extra-boolean/count/

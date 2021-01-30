@@ -1,4 +1,12 @@
-Check if any value is true. [:package:] [:smiley_cat:] [:running:] [:moon:] [:scroll:] [:newspaper:] [:blue_book:]
+Check if any value is true.
+[:package:](https://www.npmjs.com/package/@extra-boolean/or)
+[:smiley_cat:](https://www.npmjs.com/package/@extra-boolean/or)
+[:running:](https://npm.runkit.com/@extra-boolean/or)
+[:vhs:](https://github.com/nodef/extra-boolean/wiki/:vhs:)
+[:moon:](https://www.npmjs.com/package/@extra-boolean/or.min)
+[:scroll:](https://unpkg.com/@extra-boolean/or/)
+[:newspaper:](https://nodef.github.io/extra-boolean/)
+[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
 
 <br>
 
@@ -40,19 +48,3 @@ boolean.or(false, false, false, false);
 - [Or operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/or-operator)
 - [OR gate](https://en.wikipedia.org/wiki/OR_gate)
 - [Logical disjunction](https://en.wikipedia.org/wiki/Logical_disjunction)
-
-
-[and]: https://github.com/nodef/extra-boolean/wiki/and
-[or]: https://github.com/nodef/extra-boolean/wiki/or
-[not]: https://github.com/nodef/extra-boolean/wiki/not
-[xor]: https://github.com/nodef/extra-boolean/wiki/xor
-[nor]: https://github.com/nodef/extra-boolean/wiki/nor
-[:vhs:]: https://github.com/nodef/extra-boolean/wiki/:vhs:
-[:ledger:]: https://unpkg.com/extra-boolean/
-[:newspaper:]: https://nodef.github.io/extra-boolean/
-[:blue_book:]: https://github.com/nodef/extra-boolean/wiki/
-[:package:]: https://www.npmjs.com/package/@extra-boolean/or
-[:smiley_cat:]: https://www.npmjs.com/package/@extra-boolean/or
-[:running:]: https://npm.runkit.com/@extra-boolean/or
-[:moon:]: https://www.npmjs.com/package/@extra-boolean/or.min
-[:scroll:]: https://unpkg.com/@extra-boolean/or/

@@ -1,4 +1,12 @@
 Check if antecedent ⇏ consequent (a ⇏ b).
+[:package:](https://www.npmjs.com/package/@extra-boolean/nimply)
+[:smiley_cat:](https://www.npmjs.com/package/@extra-boolean/nimply)
+[:running:](https://npm.runkit.com/@extra-boolean/nimply)
+[:vhs:](https://github.com/nodef/extra-boolean/wiki/:vhs:)
+[:moon:](https://www.npmjs.com/package/@extra-boolean/nimply.min)
+[:scroll:](https://unpkg.com/@extra-boolean/nimply/)
+[:newspaper:](https://nodef.github.io/extra-boolean/)
+[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
 
 <br>
 
@@ -33,17 +41,3 @@ boolean.nimply(false, false);
 - [Boolean operators: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/boolean.htm)
 - [Imp operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/imp-operator)
 - [NIMPLY gate](https://en.wikipedia.org/wiki/NIMPLY_gate)
-
-
-[imply]: https://github.com/nodef/extra-boolean/wiki/imply
-[eq]: https://github.com/nodef/extra-boolean/wiki/eq
-[nimply]: https://github.com/nodef/extra-boolean/wiki/nimply
-[:vhs:]: https://github.com/nodef/extra-boolean/wiki/:vhs:
-[:ledger:]: https://unpkg.com/extra-boolean/
-[:newspaper:]: https://nodef.github.io/extra-boolean/
-[:blue_book:]: https://github.com/nodef/extra-boolean/wiki/
-[:package:]: https://www.npmjs.com/package/@extra-boolean/nimply
-[:smiley_cat:]: https://www.npmjs.com/package/@extra-boolean/nimply
-[:running:]: https://npm.runkit.com/@extra-boolean/nimply
-[:moon:]: https://www.npmjs.com/package/@extra-boolean/nimply.min
-[:scroll:]: https://unpkg.com/@extra-boolean/nimply/

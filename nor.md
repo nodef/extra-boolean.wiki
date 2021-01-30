@@ -1,4 +1,12 @@
-Check if all values are false. [:package:] [:smiley_cat:] [:running:] [:moon:] [:scroll:] [:newspaper:] [:blue_book:]
+Check if all values are false.
+[:package:](https://www.npmjs.com/package/@extra-boolean/nor)
+[:smiley_cat:](https://www.npmjs.com/package/@extra-boolean/nor)
+[:running:](https://npm.runkit.com/@extra-boolean/nor)
+[:vhs:](https://github.com/nodef/extra-boolean/wiki/:vhs:)
+[:moon:](https://www.npmjs.com/package/@extra-boolean/nor.min)
+[:scroll:](https://unpkg.com/@extra-boolean/nor/)
+[:newspaper:](https://nodef.github.io/extra-boolean/)
+[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
 
 <br>
 
@@ -39,19 +47,3 @@ boolean.nor(false, false, true, false);
 - [Boolean operators: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/boolean.htm)
 - [Or operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/or-operator)
 - [NOR gate](https://en.wikipedia.org/wiki/NOR_gate)
-
-
-[and]: https://github.com/nodef/extra-boolean/wiki/and
-[or]: https://github.com/nodef/extra-boolean/wiki/or
-[not]: https://github.com/nodef/extra-boolean/wiki/not
-[xor]: https://github.com/nodef/extra-boolean/wiki/xor
-[nor]: https://github.com/nodef/extra-boolean/wiki/nor
-[:vhs:]: https://github.com/nodef/extra-boolean/wiki/:vhs:
-[:ledger:]: https://unpkg.com/extra-boolean/
-[:newspaper:]: https://nodef.github.io/extra-boolean/
-[:blue_book:]: https://github.com/nodef/extra-boolean/wiki/
-[:package:]: https://www.npmjs.com/package/@extra-boolean/nor
-[:smiley_cat:]: https://www.npmjs.com/package/@extra-boolean/nor
-[:running:]: https://npm.runkit.com/@extra-boolean/nor
-[:moon:]: https://www.npmjs.com/package/@extra-boolean/nor.min
-[:scroll:]: https://unpkg.com/@extra-boolean/nor/
