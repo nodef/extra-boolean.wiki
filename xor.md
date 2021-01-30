@@ -8,6 +8,9 @@ Check if odd no. of values are true.
 [:newspaper:](https://nodef.github.io/extra-boolean/)
 [:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
 
+> Similar: [xor], [xnor].<br>
+> Similar: [and], [or], [not], [xor].
+
 <br>
 
 ```javascript
@@ -48,3 +51,9 @@ boolean.xor(true, true, true, true);
 - [Xor operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/xor-operator)
 - [XOR gate](https://en.wikipedia.org/wiki/XOR_gate)
 - [Exclusive or](https://en.wikipedia.org/wiki/Exclusive_or)
+
+[xor]: https://github.com/nodef/extra-boolean/wiki/xor
+[xnor]: https://github.com/nodef/extra-boolean/wiki/xnor
+[and]: https://github.com/nodef/extra-boolean/wiki/and
+[or]: https://github.com/nodef/extra-boolean/wiki/or
+[not]: https://github.com/nodef/extra-boolean/wiki/not

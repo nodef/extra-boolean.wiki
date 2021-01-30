@@ -8,6 +8,8 @@ Count no. of true values.
 [:newspaper:](https://nodef.github.io/extra-boolean/)
 [:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
 
+> Can be used to implement one-hot / one-cold detector.
+
 <br>
 
 ```javascript

@@ -8,6 +8,9 @@ Check if all values are true.
 [:newspaper:](https://nodef.github.io/extra-boolean/)
 [:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
 
+> Similar: [and], [nand].<br>
+> Similar: [and], [or], [not], [xor].
+
 <br>
 
 ```javascript
@@ -48,3 +51,9 @@ boolean.and(true, false, true, true);
 - [And operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/and-operator)
 - [AND gate](https://en.wikipedia.org/wiki/AND_gate)
 - [Logical conjunction](https://en.wikipedia.org/wiki/Logical_conjunction)
+
+[and]: https://github.com/nodef/extra-boolean/wiki/and
+[nand]: https://github.com/nodef/extra-boolean/wiki/nand
+[or]: https://github.com/nodef/extra-boolean/wiki/or
+[not]: https://github.com/nodef/extra-boolean/wiki/not
+[xor]: https://github.com/nodef/extra-boolean/wiki/xor

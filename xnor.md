@@ -8,6 +8,9 @@ Check if even no. of values are true.
 [:newspaper:](https://nodef.github.io/extra-boolean/)
 [:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
 
+> Similar: [xor], [xnor].<br>
+> Similar: [and], [or], [not], [xor].
+
 <br>
 
 ```javascript
@@ -47,3 +50,9 @@ boolean.xnor(true, true, true, false);
 - [Boolean operators: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/boolean.htm)
 - [Xor operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/xor-operator)
 - [XNOR gate](https://en.wikipedia.org/wiki/XNOR_gate)
+
+[xor]: https://github.com/nodef/extra-boolean/wiki/xor
+[xnor]: https://github.com/nodef/extra-boolean/wiki/xnor
+[and]: https://github.com/nodef/extra-boolean/wiki/and
+[or]: https://github.com/nodef/extra-boolean/wiki/or
+[not]: https://github.com/nodef/extra-boolean/wiki/not
