@@ -2,11 +2,11 @@ Check if antecedent ⇔ consequent (a ⇔ b).
 
 <br>
 
-```java
+```javascript
 boolean.xor(a, b, ...)
 ```
 
-```java
+```javascript
 const boolean = require('extra-boolean');
 
 boolean.eq(false, false);

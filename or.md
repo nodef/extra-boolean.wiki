@@ -2,11 +2,11 @@ Check if any value is true.
 
 <br>
 
-```java
+```javascript
 boolean.or(a, b, ...)
 ```
 
-```java
+```javascript
 const boolean = require('extra-boolean');
 
 boolean.or(true, false);

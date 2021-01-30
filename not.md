@@ -2,11 +2,11 @@ Check if value is false.
 
 <br>
 
-```java
+```javascript
 boolean.xor(a, b, ...)
 ```
 
-```java
+```javascript
 const boolean = require('extra-boolean');
 
 boolean.not(false);

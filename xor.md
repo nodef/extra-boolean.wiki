@@ -2,11 +2,11 @@ Check if odd no. of values are true.
 
 <br>
 
-```java
+```javascript
 boolean.xor(a, b, ...)
 ```
 
-```java
+```javascript
 const boolean = require('extra-boolean');
 
 boolean.xor(true, false);

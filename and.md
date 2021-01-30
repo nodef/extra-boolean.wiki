@@ -2,11 +2,11 @@ Check if all values are true.
 
 <br>
 
-```java
+```javascript
 boolean.and(a, b, ...)
 ```
 
-```java
+```javascript
 const boolean = require('extra-boolean');
 
 boolean.and(true, true);

@@ -2,11 +2,11 @@ Convert string to boolean.
 
 <br>
 
-```java
+```javascript
 boolean.xor(a, b, ...)
 ```
 
-```java
+```javascript
 const boolean = require('extra-boolean');
 
 boolean.parse("1");

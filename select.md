@@ -2,11 +2,11 @@ Check if ith value is true.
 
 <br>
 
-```java
+```javascript
 boolean.select(i, a, b, ...)
 ```
 
-```java
+```javascript
 const boolean = require('extra-boolean');
 
 boolean.select(0, true, false);

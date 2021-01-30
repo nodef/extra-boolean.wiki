@@ -2,11 +2,11 @@ Check if any value is false.
 
 <br>
 
-```java
+```javascript
 boolean.nand(a, b, ...)
 ```
 
-```java
+```javascript
 const boolean = require('extra-boolean');
 
 boolean.nand(true, false);

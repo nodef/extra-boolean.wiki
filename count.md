@@ -2,11 +2,11 @@ Count no. of true values.
 
 <br>
 
-```java
+```javascript
 boolean.count(a, b, ...)
 ```
 
-```java
+```javascript
 const boolean = require('extra-boolean');
 
 boolean.count(true, true);

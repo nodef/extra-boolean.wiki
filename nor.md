@@ -2,11 +2,11 @@ Check if all values are false.
 
 <br>
 
-```java
+```javascript
 boolean.nor(a, b, ...)
 ```
 
-```java
+```javascript
 const boolean = require('extra-boolean');
 
 boolean.nor(false, false);

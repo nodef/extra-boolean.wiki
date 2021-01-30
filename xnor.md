@@ -2,11 +2,11 @@ Check if even no. of values are true.
 
 <br>
 
-```java
+```javascript
 boolean.xnor(a, b, ...)
 ```
 
-```java
+```javascript
 const boolean = require('extra-boolean');
 
 boolean.xnor(true, true);
