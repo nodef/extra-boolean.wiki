@@ -2,7 +2,7 @@ Check if ith value is true.
 [:package:](https://www.npmjs.com/package/@extra-boolean/select)
 [:smiley_cat:](https://www.npmjs.com/package/@extra-boolean/select)
 [:running:](https://npm.runkit.com/@extra-boolean/select)
-[:vhs:](https://github.com/nodef/extra-boolean/wiki/:vhs:)
+[:vhs:](https://asciinema.org/a/337221)
 [:moon:](https://www.npmjs.com/package/@extra-boolean/select.min)
 [:scroll:](https://unpkg.com/@extra-boolean/select/)
 [:newspaper:](https://nodef.github.io/extra-boolean/)

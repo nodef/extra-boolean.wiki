@@ -2,7 +2,7 @@ Count no. of true values.
 [:package:](https://www.npmjs.com/package/@extra-boolean/count)
 [:smiley_cat:](https://www.npmjs.com/package/@extra-boolean/count)
 [:running:](https://npm.runkit.com/@extra-boolean/count)
-[:vhs:](https://github.com/nodef/extra-boolean/wiki/:vhs:)
+[:vhs:](https://asciinema.org/a/337221)
 [:moon:](https://www.npmjs.com/package/@extra-boolean/count.min)
 [:scroll:](https://unpkg.com/@extra-boolean/count/)
 [:newspaper:](https://nodef.github.io/extra-boolean/)

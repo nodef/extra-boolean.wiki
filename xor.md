@@ -2,7 +2,7 @@ Check if odd no. of values are true.
 [:package:](https://www.npmjs.com/package/@extra-boolean/xor)
 [:smiley_cat:](https://www.npmjs.com/package/@extra-boolean/xor)
 [:running:](https://npm.runkit.com/@extra-boolean/xor)
-[:vhs:](https://github.com/nodef/extra-boolean/wiki/:vhs:)
+[:vhs:](https://asciinema.org/a/337221)
 [:moon:](https://www.npmjs.com/package/@extra-boolean/xor.min)
 [:scroll:](https://unpkg.com/@extra-boolean/xor/)
 [:newspaper:](https://nodef.github.io/extra-boolean/)

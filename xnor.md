@@ -2,7 +2,7 @@ Check if even no. of values are true.
 [:package:](https://www.npmjs.com/package/@extra-boolean/xnor)
 [:smiley_cat:](https://www.npmjs.com/package/@extra-boolean/xnor)
 [:running:](https://npm.runkit.com/@extra-boolean/xnor)
-[:vhs:](https://github.com/nodef/extra-boolean/wiki/:vhs:)
+[:vhs:](https://asciinema.org/a/337221)
 [:moon:](https://www.npmjs.com/package/@extra-boolean/xnor.min)
 [:scroll:](https://unpkg.com/@extra-boolean/xnor/)
 [:newspaper:](https://nodef.github.io/extra-boolean/)

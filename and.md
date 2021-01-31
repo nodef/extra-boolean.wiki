@@ -2,7 +2,7 @@ Check if all values are true.
 [:package:](https://www.npmjs.com/package/@extra-boolean/and)
 [:smiley_cat:](https://www.npmjs.com/package/@extra-boolean/and)
 [:running:](https://npm.runkit.com/@extra-boolean/and)
-[:vhs:](https://github.com/nodef/extra-boolean/wiki/:vhs:)
+[:vhs:](https://asciinema.org/a/337221)
 [:moon:](https://www.npmjs.com/package/@extra-boolean/and.min)
 [:scroll:](https://unpkg.com/@extra-boolean/and/)
 [:newspaper:](https://nodef.github.io/extra-boolean/)

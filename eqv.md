@@ -2,7 +2,7 @@ Check if antecedent ⇔ consequent (a ⇔ b).
 [:package:](https://www.npmjs.com/package/@extra-boolean/eqv)
 [:smiley_cat:](https://www.npmjs.com/package/@extra-boolean/eqv)
 [:running:](https://npm.runkit.com/@extra-boolean/eqv)
-[:vhs:](https://github.com/nodef/extra-boolean/wiki/:vhs:)
+[:vhs:](https://asciinema.org/a/337221)
 [:moon:](https://www.npmjs.com/package/@extra-boolean/eqv.min)
 [:scroll:](https://unpkg.com/@extra-boolean/eqv/)
 [:newspaper:](https://nodef.github.io/extra-boolean/)
