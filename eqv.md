@@ -19,7 +19,7 @@ boolean.eqv(a, b);
 ```
 
 ```javascript
-const boolean = require('extra-boolean');
+const boolean = require("extra-boolean");
 
 boolean.eqv(false, false);
 // true

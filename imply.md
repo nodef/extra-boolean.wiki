@@ -20,7 +20,7 @@ boolean.imply(a, b);
 ```
 
 ```javascript
-const boolean = require('extra-boolean');
+const boolean = require("extra-boolean");
 
 boolean.imply(false, false);
 // true

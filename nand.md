@@ -26,7 +26,7 @@ boolean.nand([a], [b], [c], [d], [e], [f], [g], [h]);
 ```
 
 ```javascript
-const boolean = require('extra-boolean');
+const boolean = require("extra-boolean");
 
 boolean.nand(true, false);
 // true

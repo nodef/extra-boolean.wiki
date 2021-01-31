@@ -26,7 +26,7 @@ boolean.nor([a], [b], [c], [d], [e], [f], [g], [h]);
 ```
 
 ```javascript
-const boolean = require('extra-boolean');
+const boolean = require("extra-boolean");
 
 boolean.nor(false, false);
 // true

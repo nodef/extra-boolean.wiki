@@ -20,7 +20,7 @@ boolean.nimply(a, b);
 ```
 
 ```javascript
-const boolean = require('extra-boolean');
+const boolean = require("extra-boolean");
 
 boolean.nimply(true, false);
 // true

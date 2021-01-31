@@ -24,7 +24,7 @@ boolean.select(i, [a], [b], [c], [d], [e], [f], [g], [h]);
 ```
 
 ```javascript
-const boolean = require('extra-boolean');
+const boolean = require("extra-boolean");
 
 boolean.select(0, true, false);
 // true            ^

@@ -16,7 +16,7 @@ boolean.is(v);
 ```
 
 ```javascript
-const boolean = require('extra-boolean');
+const boolean = require("extra-boolean");
 
 boolean.imply(false, false);
 // true

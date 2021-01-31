@@ -16,7 +16,7 @@ boolean.parse(s);
 ```
 
 ```javascript
-const boolean = require('extra-boolean');
+const boolean = require("extra-boolean");
 
 boolean.parse("1");
 boolean.parse("truthy");
