@@ -18,16 +18,13 @@ boolean.is(v);
 ```javascript
 const boolean = require("extra-boolean");
 
-boolean.imply(false, false);
+boolean.is(true);
 // true
 
-boolean.imply(false, true);
+boolean.is(false);
 // true
 
-boolean.imply(true, true);
-// true
-
-boolean.imply(true, false);
+boolean.is(0);
 // false
 ```
 
@@ -37,7 +34,4 @@ boolean.imply(true, false);
 
 ## References
 
-- [Boolean operators: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/boolean.htm)
-- [Imp operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/imp-operator)
-- [IMPLY gate](https://en.wikipedia.org/wiki/IMPLY_gate)
-- [Material conditional](https://en.wikipedia.org/wiki/Material_conditional)
+- [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
