@@ -1,4 +1,4 @@
-Checks if value is boolean.
+Check if value is boolean.
 [:package:](https://www.npmjs.com/package/@extra-boolean/is)
 [:smiley_cat:](https://www.npmjs.com/package/@extra-boolean/is)
 [:running:](https://npm.runkit.com/@extra-boolean/is)
