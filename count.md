@@ -1,6 +1,6 @@
 Count no. of true values.
 [:package:](https://www.npmjs.com/package/@extra-boolean/count)
-[:smiley_cat:](https://www.npmjs.com/package/@extra-boolean/count)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-boolean)
 [:running:](https://npm.runkit.com/@extra-boolean/count)
 [:vhs:](https://asciinema.org/a/337221)
 [:moon:](https://www.npmjs.com/package/@extra-boolean/count.min)
