@@ -1,4 +1,4 @@
-Check if even no. of values are true.
+Checks if even no. of values are true.
 [:package:](https://www.npmjs.com/package/@extra-boolean/xnor)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-boolean)
 [:running:](https://npm.runkit.com/@extra-boolean/xnor)

@@ -1,4 +1,4 @@
-Count no. of true values.
+Counts no. of true values.
 [:package:](https://www.npmjs.com/package/@extra-boolean/count)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-boolean)
 [:running:](https://npm.runkit.com/@extra-boolean/count)

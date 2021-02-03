@@ -1,4 +1,4 @@
-Check if all values are false.
+Checks if all values are false.
 [:package:](https://www.npmjs.com/package/@extra-boolean/nor)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-boolean)
 [:running:](https://npm.runkit.com/@extra-boolean/nor)

@@ -1,4 +1,4 @@
-Check if value is false.
+Checks if value is false.
 [:package:](https://www.npmjs.com/package/@extra-boolean/not)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-boolean)
 [:running:](https://npm.runkit.com/@extra-boolean/not)

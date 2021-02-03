@@ -1,4 +1,4 @@
-Check if ith value is true.
+Checks if ith value is true.
 [:package:](https://www.npmjs.com/package/@extra-boolean/select)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-boolean)
 [:running:](https://npm.runkit.com/@extra-boolean/select)
