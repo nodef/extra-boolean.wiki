@@ -2,7 +2,7 @@ Checks if all values are true.
 [:package:](https://www.npmjs.com/package/@extra-boolean/and)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-boolean)
 [:running:](https://npm.runkit.com/@extra-boolean/and)
-[:vhs:](https://asciinema.org/a/337221)
+[:vhs:](undefined)
 [:moon:](https://www.npmjs.com/package/@extra-boolean/and.min)
 [:scroll:](https://unpkg.com/@extra-boolean/and/)
 [:newspaper:](https://nodef.github.io/extra-boolean/)
@@ -26,19 +26,10 @@ boolean.and([a], [b], [c], [d], [e], [f], [g], [h]);
 ```
 
 ```javascript
-const boolean = require("extra-boolean");
-
-boolean.and(true, true);
-// true
-
-boolean.and(true, false);
-// false
-
-boolean.and(true, true, true, true);
-// true
-
-boolean.and(true, false, true, true);
-// false
+and(true, true)              === true
+and(true, false)             === false
+and(true, true, true, true)  === true
+and(true, false, true, true) === false
 ```
 
 <br>
