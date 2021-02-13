@@ -8,6 +8,7 @@ Checks if antecedent ⇔ consequent (a ⇔ b).
 [:newspaper:](https://nodef.github.io/extra-boolean/)
 [:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
 
+> Similar: [eq], [neq].<br>
 > Similar: [imply], [eq].
 
 <br>
@@ -47,3 +48,4 @@ boolean.eqv(true, false);
 
 [imply]: https://github.com/nodef/extra-boolean/wiki/imply
 [eq]: https://github.com/nodef/extra-boolean/wiki/eq
+[neq]: https://github.com/nodef/extra-boolean/wiki/neq
