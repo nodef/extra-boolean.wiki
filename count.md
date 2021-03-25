@@ -13,7 +13,7 @@ Counts no. of true values.
 <br>
 
 ```javascript
-boolean.count([a], [b], [c], [d], [e], [f], [g], [h]);
+count([a], [b], [c], [d], [e], [f], [g], [h])
 // a: 1st boolean
 // b: 2nd boolean
 // c: 3rd boolean
@@ -25,18 +25,18 @@ boolean.count([a], [b], [c], [d], [e], [f], [g], [h]);
 ```
 
 ```javascript
-const boolean = require("extra-boolean");
+const {count} = require("extra-boolean");
 
-boolean.count(true, true);
+count(true, true);
 // 2
 
-boolean.count(true, false);
+count(true, false);
 // 1
 
-boolean.count(true, true, true, false);
+count(true, true, true, false);
 // 3           ^     ^     ^
 
-boolean.count(false, true, false, false);
+count(false, true, false, false);
 // 1                  ^
 ```
 

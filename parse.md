@@ -11,21 +11,21 @@ Converts string to boolean.
 <br>
 
 ```javascript
-boolean.parse(s);
+parse(s)
 // s: a string
 ```
 
 ```javascript
-const boolean = require("extra-boolean");
+const {parse} = require("extra-boolean");
 
-boolean.parse("1");
-boolean.parse("truthy");
-boolean.parse("not off");
+parse("1");
+parse("truthy");
+parse("not off");
 // true
 
-boolean.parse("not true");
-boolean.parse("inactive");
-boolean.parse("disabled");
+parse("not true");
+parse("inactive");
+parse("disabled");
 // false
 ```
 

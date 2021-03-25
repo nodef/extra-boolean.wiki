@@ -14,7 +14,7 @@ Checks if all values are false.
 <br>
 
 ```javascript
-boolean.nor([a], [b], [c], [d], [e], [f], [g], [h]);
+nor([a], [b], [c], [d], [e], [f], [g], [h])
 // a: 1st boolean
 // b: 2nd boolean
 // c: 3rd boolean
@@ -26,18 +26,18 @@ boolean.nor([a], [b], [c], [d], [e], [f], [g], [h]);
 ```
 
 ```javascript
-const boolean = require("extra-boolean");
+const {nor} = require("extra-boolean");
 
-boolean.nor(false, false);
+nor(false, false);
 // true
 
-boolean.nor(true, false);
+nor(true, false);
 // false
 
-boolean.nor(false, false, false, false);
+nor(false, false, false, false);
 // true
 
-boolean.nor(false, false, true, false);
+nor(false, false, true, false);
 // false
 ```
 

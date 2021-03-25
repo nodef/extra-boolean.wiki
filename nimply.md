@@ -14,24 +14,24 @@ Checks if antecedent ⇏ consequent (a ⇏ b).
 <br>
 
 ```javascript
-boolean.nimply(a, b);
+nimply(a, b)
 // a: antecedent
 // b: consequent
 ```
 
 ```javascript
-const boolean = require("extra-boolean");
+const {nimply} = require("extra-boolean");
 
-boolean.nimply(true, false);
+nimply(true, false);
 // true
 
-boolean.nimply(true, true);
+nimply(true, true);
 // false
 
-boolean.nimply(false, true);
+nimply(false, true);
 // false
 
-boolean.nimply(false, false);
+nimply(false, false);
 // false
 ```
 

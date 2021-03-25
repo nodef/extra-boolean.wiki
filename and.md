@@ -14,7 +14,7 @@ Checks if all values are true.
 <br>
 
 ```javascript
-boolean.and([a], [b], [c], [d], [e], [f], [g], [h]);
+and([a], [b], [c], [d], [e], [f], [g], [h])
 // a: 1st boolean
 // b: 2nd boolean
 // c: 3rd boolean
@@ -26,18 +26,18 @@ boolean.and([a], [b], [c], [d], [e], [f], [g], [h]);
 ```
 
 ```javascript
-const boolean = require("extra-boolean");
+const {and} = require("extra-boolean");
 
-boolean.and(true, true);
+and(true, true);
 // true
 
-boolean.and(true, false);
+and(true, false);
 // false
 
-boolean.and(true, true, true, true);
+and(true, true, true, true);
 // true
 
-boolean.and(true, false, true, true);
+and(true, false, true, true);
 // false
 ```
 

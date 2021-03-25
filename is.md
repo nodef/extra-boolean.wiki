@@ -11,20 +11,20 @@ Checks if value is boolean.
 <br>
 
 ```javascript
-boolean.is(v);
+is(v)
 // v: a value
 ```
 
 ```javascript
-const boolean = require("extra-boolean");
+const {is} = require("extra-boolean");
 
-boolean.is(true);
+is(true);
 // true
 
-boolean.is(false);
+is(false);
 // true
 
-boolean.is(0);
+is(0);
 // false
 ```
 

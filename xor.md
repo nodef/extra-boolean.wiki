@@ -14,7 +14,7 @@ Checks if odd no. of values are true.
 <br>
 
 ```javascript
-boolean.xor([a], [b], [c], [d], [e], [f], [g], [h]);
+xor([a], [b], [c], [d], [e], [f], [g], [h])
 // a: 1st boolean
 // b: 2nd boolean
 // c: 3rd boolean
@@ -26,18 +26,18 @@ boolean.xor([a], [b], [c], [d], [e], [f], [g], [h]);
 ```
 
 ```javascript
-const boolean = require("extra-boolean");
+const {xor} = require("extra-boolean");
 
-boolean.xor(true, false);
+xor(true, false);
 // true
 
-boolean.xor(true, true);
+xor(true, true);
 // false
 
-boolean.xor(true, true, true, false);
+xor(true, true, true, false);
 // true
 
-boolean.xor(true, true, true, true);
+xor(true, true, true, true);
 // false
 ```
 

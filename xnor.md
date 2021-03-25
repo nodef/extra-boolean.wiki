@@ -14,7 +14,7 @@ Checks if even no. of values are true.
 <br>
 
 ```javascript
-boolean.xnor([a], [b], [c], [d], [e], [f], [g], [h]);
+xnor([a], [b], [c], [d], [e], [f], [g], [h])
 // a: 1st boolean
 // b: 2nd boolean
 // c: 3rd boolean
@@ -26,18 +26,18 @@ boolean.xnor([a], [b], [c], [d], [e], [f], [g], [h]);
 ```
 
 ```javascript
-const boolean = require("extra-boolean");
+const {xnor} = require("extra-boolean");
 
-boolean.xnor(true, true);
+xnor(true, true);
 // true
 
-boolean.xnor(false, true);
+xnor(false, true);
 // false
 
-boolean.xnor(true, true, false, false);
+xnor(true, true, false, false);
 // true
 
-boolean.xnor(true, true, true, false);
+xnor(true, true, true, false);
 // false
 ```
 

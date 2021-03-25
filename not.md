@@ -13,17 +13,17 @@ Checks if value is false.
 <br>
 
 ```javascript
-boolean.not(a);
+not(a)
 // a: a boolean
 ```
 
 ```javascript
-const boolean = require("extra-boolean");
+const {not} = require("extra-boolean");
 
-boolean.not(false);
+not(false);
 // true
 
-boolean.not(true);
+not(true);
 // false
 ```
 

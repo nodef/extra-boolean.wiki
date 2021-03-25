@@ -14,7 +14,7 @@ Checks if any value is true.
 <br>
 
 ```javascript
-boolean.or([a], [b], [c], [d], [e], [f], [g], [h]);
+or([a], [b], [c], [d], [e], [f], [g], [h])
 // a: 1st boolean
 // b: 2nd boolean
 // c: 3rd boolean
@@ -26,18 +26,18 @@ boolean.or([a], [b], [c], [d], [e], [f], [g], [h]);
 ```
 
 ```javascript
-const boolean = require("extra-boolean");
+const {or} = require("extra-boolean");
 
-boolean.or(true, false);
+or(true, false);
 // true
 
-boolean.or(false, false);
+or(false, false);
 // false
 
-boolean.or(false, true, false, true);
+or(false, true, false, true);
 // true
 
-boolean.or(false, false, false, false);
+or(false, false, false, false);
 // false
 ```
 

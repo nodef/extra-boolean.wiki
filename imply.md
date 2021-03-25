@@ -14,24 +14,24 @@ Checks if antecedent ⇒ consequent (a ⇒ b).
 <br>
 
 ```javascript
-boolean.imply(a, b);
+imply(a, b)
 // a: antecedent
 // b: consequent
 ```
 
 ```javascript
-const boolean = require("extra-boolean");
+const {imply} = require("extra-boolean");
 
-boolean.imply(false, false);
+imply(false, false);
 // true
 
-boolean.imply(false, true);
+imply(false, true);
 // true
 
-boolean.imply(true, true);
+imply(true, true);
 // true
 
-boolean.imply(true, false);
+imply(true, false);
 // false
 ```
 

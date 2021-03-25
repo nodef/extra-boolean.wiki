@@ -14,24 +14,24 @@ Checks if antecedent ⇒ consequent (a ⇒ b).
 <br>
 
 ```javascript
-boolean.imp(a, b);
+imp(a, b)
 // a: antecedent
 // b: consequent
 ```
 
 ```javascript
-const boolean = require("extra-boolean");
+const {imp} = require("extra-boolean");
 
-boolean.imp(false, false);
+imp(false, false);
 // true
 
-boolean.imp(false, true);
+imp(false, true);
 // true
 
-boolean.imp(true, true);
+imp(true, true);
 // true
 
-boolean.imp(true, false);
+imp(true, false);
 // false
 ```
 

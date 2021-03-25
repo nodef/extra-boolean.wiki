@@ -14,7 +14,7 @@ Checks if any value is false.
 <br>
 
 ```javascript
-boolean.nand([a], [b], [c], [d], [e], [f], [g], [h]);
+nand([a], [b], [c], [d], [e], [f], [g], [h])
 // a: 1st boolean
 // b: 2nd boolean
 // c: 3rd boolean
@@ -26,18 +26,18 @@ boolean.nand([a], [b], [c], [d], [e], [f], [g], [h]);
 ```
 
 ```javascript
-const boolean = require("extra-boolean");
+const {nand} = require("extra-boolean");
 
-boolean.nand(true, false);
+nand(true, false);
 // true
 
-boolean.nand(true, true);
+nand(true, true);
 // false
 
-boolean.nand(true, true, false, true);
+nand(true, true, false, true);
 // true
 
-boolean.nand(true, true, true, true);
+nand(true, true, true, true);
 // false
 ```
 

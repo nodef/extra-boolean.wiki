@@ -11,7 +11,7 @@ Checks if ith value is true.
 <br>
 
 ```javascript
-boolean.select(i, [a], [b], [c], [d], [e], [f], [g], [h]);
+select(i, [a], [b], [c], [d], [e], [f], [g], [h])
 // i: index
 // a: 1st boolean
 // b: 2nd boolean
@@ -24,18 +24,18 @@ boolean.select(i, [a], [b], [c], [d], [e], [f], [g], [h]);
 ```
 
 ```javascript
-const boolean = require("extra-boolean");
+const {select} = require("extra-boolean");
 
-boolean.select(0, true, false);
+select(0, true, false);
 // true            ^
 
-boolean.select(1, true, false);
+select(1, true, false);
 // false                  ^
 
-boolean.select(1, true, true, false, false);
+select(1, true, true, false, false);
 // true                  ^
 
-boolean.select(2, true, true, false, false);
+select(2, true, true, false, false);
 // false                        ^
 ```
 

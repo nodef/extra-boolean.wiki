@@ -14,24 +14,24 @@ Checks if antecedent ⇎ consequent (a ⇎ b).
 <br>
 
 ```javascript
-boolean.neq(a, b);
+neq(a, b)
 // a: antecedent
 // b: consequent
 ```
 
 ```javascript
-const boolean = require("extra-boolean");
+const {neq} = require("extra-boolean");
 
-boolean.neq(true, false)
+neq(true, false)
 // true
 
-boolean.neq(false, true)
+neq(false, true)
 // true
 
-boolean.neq(true, true)
+neq(true, true)
 // false
 
-boolean.neq(false, false)
+neq(false, false)
 // false
 ```
 
