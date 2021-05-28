@@ -1,12 +1,11 @@
-Checks if antecedent ⇏ consequent (a ⇏ b).
-[:package:](https://www.npmjs.com/package/@extra-boolean/nimply)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-boolean)
-[:running:](https://npm.runkit.com/@extra-boolean/nimply)
-[:vhs:](https://asciinema.org/a/337221)
-[:moon:](https://www.npmjs.com/package/@extra-boolean/nimply.min)
-[:scroll:](https://unpkg.com/@extra-boolean/nimply/)
-[:newspaper:](https://nodef.github.io/extra-boolean/)
-[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
+Checks if antecedent ⇏ consequent (a ⇏ b).<br>
+📦 [NPM](https://www.npmjs.com/package/@extra-boolean/nimply),
+😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-boolean),
+🏃 [RunKit](https://npm.runkit.com/@extra-boolean/nimply),
+🌔 [Minified](https://www.npmjs.com/package/@extra-boolean/nimply.min),
+📜 [Files](https://unpkg.com/@extra-boolean/nimply/),
+📰 [JSDoc](https://nodef.github.io/extra-boolean/),
+📘 [Wiki](https://github.com/nodef/extra-boolean/wiki/).
 
 > Similar: [imply], [nimply].<br>
 > Similar: [imply], [eq].

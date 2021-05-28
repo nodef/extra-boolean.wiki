@@ -1,12 +1,11 @@
-Checks if ith value is true.
-[:package:](https://www.npmjs.com/package/@extra-boolean/select)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-boolean)
-[:running:](https://npm.runkit.com/@extra-boolean/select)
-[:vhs:](https://asciinema.org/a/337221)
-[:moon:](https://www.npmjs.com/package/@extra-boolean/select.min)
-[:scroll:](https://unpkg.com/@extra-boolean/select/)
-[:newspaper:](https://nodef.github.io/extra-boolean/)
-[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
+Checks if ith value is true.<br>
+📦 [NPM](https://www.npmjs.com/package/@extra-boolean/select),
+😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-boolean),
+🏃 [RunKit](https://npm.runkit.com/@extra-boolean/select),
+🌔 [Minified](https://www.npmjs.com/package/@extra-boolean/select.min),
+📜 [Files](https://unpkg.com/@extra-boolean/select/),
+📰 [JSDoc](https://nodef.github.io/extra-boolean/),
+📘 [Wiki](https://github.com/nodef/extra-boolean/wiki/).
 
 <br>
 

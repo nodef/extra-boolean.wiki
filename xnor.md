@@ -1,12 +1,11 @@
-Checks if even no. of values are true.
-[:package:](https://www.npmjs.com/package/@extra-boolean/xnor)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-boolean)
-[:running:](https://npm.runkit.com/@extra-boolean/xnor)
-[:vhs:](https://asciinema.org/a/337221)
-[:moon:](https://www.npmjs.com/package/@extra-boolean/xnor.min)
-[:scroll:](https://unpkg.com/@extra-boolean/xnor/)
-[:newspaper:](https://nodef.github.io/extra-boolean/)
-[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
+Checks if even no. of values are true.<br>
+📦 [NPM](https://www.npmjs.com/package/@extra-boolean/xnor),
+😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-boolean),
+🏃 [RunKit](https://npm.runkit.com/@extra-boolean/xnor),
+🌔 [Minified](https://www.npmjs.com/package/@extra-boolean/xnor.min),
+📜 [Files](https://unpkg.com/@extra-boolean/xnor/),
+📰 [JSDoc](https://nodef.github.io/extra-boolean/),
+📘 [Wiki](https://github.com/nodef/extra-boolean/wiki/).
 
 > Similar: [xor], [xnor].<br>
 > Similar: [and], [or], [not], [xor].

@@ -1,12 +1,11 @@
-Converts string to boolean.
-[:package:](https://www.npmjs.com/package/@extra-boolean/parse)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-boolean)
-[:running:](https://npm.runkit.com/@extra-boolean/parse)
-[:vhs:](https://asciinema.org/a/337221)
-[:moon:](https://www.npmjs.com/package/@extra-boolean/parse.min)
-[:scroll:](https://unpkg.com/@extra-boolean/parse/)
-[:newspaper:](https://nodef.github.io/extra-boolean/)
-[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
+Converts string to boolean.<br>
+📦 [NPM](https://www.npmjs.com/package/@extra-boolean/parse),
+😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-boolean),
+🏃 [RunKit](https://npm.runkit.com/@extra-boolean/parse),
+🌔 [Minified](https://www.npmjs.com/package/@extra-boolean/parse.min),
+📜 [Files](https://unpkg.com/@extra-boolean/parse/),
+📰 [JSDoc](https://nodef.github.io/extra-boolean/),
+📘 [Wiki](https://github.com/nodef/extra-boolean/wiki/).
 
 <br>
 

@@ -1,12 +1,11 @@
-Checks if value is boolean.
-[:package:](https://www.npmjs.com/package/@extra-boolean/is)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-boolean)
-[:running:](https://npm.runkit.com/@extra-boolean/is)
-[:vhs:](https://asciinema.org/a/337221)
-[:moon:](https://www.npmjs.com/package/@extra-boolean/is.min)
-[:scroll:](https://unpkg.com/@extra-boolean/is/)
-[:newspaper:](https://nodef.github.io/extra-boolean/)
-[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
+Checks if value is boolean.<br>
+📦 [NPM](https://www.npmjs.com/package/@extra-boolean/is),
+😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-boolean),
+🏃 [RunKit](https://npm.runkit.com/@extra-boolean/is),
+🌔 [Minified](https://www.npmjs.com/package/@extra-boolean/is.min),
+📜 [Files](https://unpkg.com/@extra-boolean/is/),
+📰 [JSDoc](https://nodef.github.io/extra-boolean/),
+📘 [Wiki](https://github.com/nodef/extra-boolean/wiki/).
 
 <br>
 

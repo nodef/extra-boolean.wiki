@@ -1,12 +1,11 @@
-Checks if antecedent ⇎ consequent (a ⇎ b).
-[:package:](https://www.npmjs.com/package/@extra-boolean/neq)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-boolean)
-[:running:](https://npm.runkit.com/@extra-boolean/neq)
-[:vhs:](https://asciinema.org/a/337221)
-[:moon:](https://www.npmjs.com/package/@extra-boolean/neq.min)
-[:scroll:](https://unpkg.com/@extra-boolean/neq/)
-[:newspaper:](https://nodef.github.io/extra-boolean/)
-[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
+Checks if antecedent ⇎ consequent (a ⇎ b).<br>
+📦 [NPM](https://www.npmjs.com/package/@extra-boolean/neq),
+😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-boolean),
+🏃 [RunKit](https://npm.runkit.com/@extra-boolean/neq),
+🌔 [Minified](https://www.npmjs.com/package/@extra-boolean/neq.min),
+📜 [Files](https://unpkg.com/@extra-boolean/neq/),
+📰 [JSDoc](https://nodef.github.io/extra-boolean/),
+📘 [Wiki](https://github.com/nodef/extra-boolean/wiki/).
 
 > Similar: [eq], [neq].<br>
 > Similar: [imply], [eq].

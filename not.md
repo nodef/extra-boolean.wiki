@@ -1,12 +1,11 @@
-Checks if value is false.
-[:package:](https://www.npmjs.com/package/@extra-boolean/not)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-boolean)
-[:running:](https://npm.runkit.com/@extra-boolean/not)
-[:vhs:](https://asciinema.org/a/337221)
-[:moon:](https://www.npmjs.com/package/@extra-boolean/not.min)
-[:scroll:](https://unpkg.com/@extra-boolean/not/)
-[:newspaper:](https://nodef.github.io/extra-boolean/)
-[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
+Checks if value is false.<br>
+📦 [NPM](https://www.npmjs.com/package/@extra-boolean/not),
+😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-boolean),
+🏃 [RunKit](https://npm.runkit.com/@extra-boolean/not),
+🌔 [Minified](https://www.npmjs.com/package/@extra-boolean/not.min),
+📜 [Files](https://unpkg.com/@extra-boolean/not/),
+📰 [JSDoc](https://nodef.github.io/extra-boolean/),
+📘 [Wiki](https://github.com/nodef/extra-boolean/wiki/).
 
 > Similar: [and], [or], [not], [xor].
 

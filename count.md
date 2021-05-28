@@ -1,12 +1,11 @@
-Counts no. of true values.
-[:package:](https://www.npmjs.com/package/@extra-boolean/count)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-boolean)
-[:running:](https://npm.runkit.com/@extra-boolean/count)
-[:vhs:](https://asciinema.org/a/337221)
-[:moon:](https://www.npmjs.com/package/@extra-boolean/count.min)
-[:scroll:](https://unpkg.com/@extra-boolean/count/)
-[:newspaper:](https://nodef.github.io/extra-boolean/)
-[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
+Counts no. of true values.<br>
+📦 [NPM](https://www.npmjs.com/package/@extra-boolean/count),
+😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-boolean),
+🏃 [RunKit](https://npm.runkit.com/@extra-boolean/count),
+🌔 [Minified](https://www.npmjs.com/package/@extra-boolean/count.min),
+📜 [Files](https://unpkg.com/@extra-boolean/count/),
+📰 [JSDoc](https://nodef.github.io/extra-boolean/),
+📘 [Wiki](https://github.com/nodef/extra-boolean/wiki/).
 
 > Can be used to implement one-hot / one-cold detector.
 

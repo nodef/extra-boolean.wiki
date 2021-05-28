@@ -1,12 +1,11 @@
-Checks if odd no. of values are true.
-[:package:](https://www.npmjs.com/package/@extra-boolean/xor)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-boolean)
-[:running:](https://npm.runkit.com/@extra-boolean/xor)
-[:vhs:](https://asciinema.org/a/337221)
-[:moon:](https://www.npmjs.com/package/@extra-boolean/xor.min)
-[:scroll:](https://unpkg.com/@extra-boolean/xor/)
-[:newspaper:](https://nodef.github.io/extra-boolean/)
-[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
+Checks if odd no. of values are true.<br>
+📦 [NPM](https://www.npmjs.com/package/@extra-boolean/xor),
+😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-boolean),
+🏃 [RunKit](https://npm.runkit.com/@extra-boolean/xor),
+🌔 [Minified](https://www.npmjs.com/package/@extra-boolean/xor.min),
+📜 [Files](https://unpkg.com/@extra-boolean/xor/),
+📰 [JSDoc](https://nodef.github.io/extra-boolean/),
+📘 [Wiki](https://github.com/nodef/extra-boolean/wiki/).
 
 > Similar: [xor], [xnor].<br>
 > Similar: [and], [or], [not], [xor].
