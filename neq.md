@@ -1,11 +1,4 @@
-Checks if antecedent ⇎ consequent (a ⇎ b).<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-boolean/neq),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-boolean),
-🏃 [RunKit](https://npm.runkit.com/@extra-boolean/neq),
-🌔 [Minified](https://www.npmjs.com/package/@extra-boolean/neq.min),
-📜 [Files](https://unpkg.com/@extra-boolean/neq/),
-📰 [JSDoc](https://nodef.github.io/extra-boolean/),
-📘 [Wiki](https://github.com/nodef/extra-boolean/wiki/).
+Check if antecedent ⇎ consequent.
 
 > Similar: [eq], [neq].<br>
 > Similar: [imply], [eq].
@@ -19,19 +12,19 @@ neq(a, b)
 ```
 
 ```javascript
-const {neq} = require("extra-boolean");
+const xboolean = require('extra-boolean');
 
-neq(true, false)
-// true
+xboolean.neq(true, false)
+// → true
 
-neq(false, true)
-// true
+xboolean.neq(false, true)
+// → true
 
-neq(true, true)
-// false
+xboolean.neq(true, true)
+// → false
 
-neq(false, false)
-// false
+xboolean.neq(false, false)
+// → false
 ```
 
 <br>

@@ -1,11 +1,4 @@
-Checks if all values are false.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-boolean/nor),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-boolean),
-🏃 [RunKit](https://npm.runkit.com/@extra-boolean/nor),
-🌔 [Minified](https://www.npmjs.com/package/@extra-boolean/nor.min),
-📜 [Files](https://unpkg.com/@extra-boolean/nor/),
-📰 [JSDoc](https://nodef.github.io/extra-boolean/),
-📘 [Wiki](https://github.com/nodef/extra-boolean/wiki/).
+Check if all booleans are false.
 
 > Similar: [or], [nor].<br>
 > Similar: [and], [or], [not], [xor].
@@ -25,19 +18,19 @@ nor([a], [b], [c], [d], [e], [f], [g], [h])
 ```
 
 ```javascript
-const {nor} = require("extra-boolean");
+const xboolean = require('extra-boolean');
 
-nor(false, false);
-// true
+xboolean.nor(false, false);
+// → true
 
-nor(true, false);
-// false
+xboolean.nor(true, false);
+// → false
 
-nor(false, false, false, false);
-// true
+xboolean.nor(false, false, false, false);
+// → true
 
-nor(false, false, true, false);
-// false
+xboolean.nor(false, false, true, false);
+// → false
 ```
 
 <br>

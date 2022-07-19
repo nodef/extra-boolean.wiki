@@ -1,11 +1,4 @@
-Checks if value is boolean.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-boolean/is),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-boolean),
-🏃 [RunKit](https://npm.runkit.com/@extra-boolean/is),
-🌔 [Minified](https://www.npmjs.com/package/@extra-boolean/is.min),
-📜 [Files](https://unpkg.com/@extra-boolean/is/),
-📰 [JSDoc](https://nodef.github.io/extra-boolean/),
-📘 [Wiki](https://github.com/nodef/extra-boolean/wiki/).
+Check if a value is boolean.
 
 <br>
 
@@ -15,16 +8,16 @@ is(v)
 ```
 
 ```javascript
-const {is} = require("extra-boolean");
+const xboolean = require('extra-boolean');
 
-is(true);
-// true
+xboolean.is(true);
+// → true
 
-is(false);
-// true
+xboolean.is(false);
+// → true
 
-is(0);
-// false
+xboolean.is(0);
+// → false
 ```
 
 <br>

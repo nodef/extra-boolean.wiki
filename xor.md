@@ -1,11 +1,4 @@
-Checks if odd no. of values are true.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-boolean/xor),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-boolean),
-🏃 [RunKit](https://npm.runkit.com/@extra-boolean/xor),
-🌔 [Minified](https://www.npmjs.com/package/@extra-boolean/xor.min),
-📜 [Files](https://unpkg.com/@extra-boolean/xor/),
-📰 [JSDoc](https://nodef.github.io/extra-boolean/),
-📘 [Wiki](https://github.com/nodef/extra-boolean/wiki/).
+Check if odd number of booleans are true.
 
 > Similar: [xor], [xnor].<br>
 > Similar: [and], [or], [not], [xor].
@@ -25,19 +18,19 @@ xor([a], [b], [c], [d], [e], [f], [g], [h])
 ```
 
 ```javascript
-const {xor} = require("extra-boolean");
+const xboolean = require('extra-boolean');
 
-xor(true, false);
-// true
+xboolean.xor(true, false);
+// → true
 
-xor(true, true);
-// false
+xboolean.xor(true, true);
+// → false
 
-xor(true, true, true, false);
-// true
+xboolean.xor(true, true, true, false);
+// → true
 
-xor(true, true, true, true);
-// false
+xboolean.xor(true, true, true, true);
+// → false
 ```
 
 <br>

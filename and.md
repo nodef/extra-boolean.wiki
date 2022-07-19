@@ -1,11 +1,4 @@
-Checks if all values are true.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-boolean/and),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-boolean),
-🏃 [RunKit](https://npm.runkit.com/@extra-boolean/and),
-🌔 [Minified](https://www.npmjs.com/package/@extra-boolean/and.min),
-📜 [Files](https://unpkg.com/@extra-boolean/and/),
-📰 [JSDoc](https://nodef.github.io/extra-boolean/),
-📘 [Wiki](https://github.com/nodef/extra-boolean/wiki/).
+Check if all booleans are true.
 
 > Similar: [and], [nand].<br>
 > Similar: [and], [or], [not], [xor].
@@ -25,19 +18,19 @@ and([a], [b], [c], [d], [e], [f], [g], [h])
 ```
 
 ```javascript
-const {and} = require("extra-boolean");
+const xboolean = require('extra-boolean');
 
-and(true, true);
-// true
+xboolean.and(true, true);
+// → true
 
-and(true, false);
-// false
+xboolean.and(true, false);
+// → false
 
-and(true, true, true, true);
-// true
+xboolean.and(true, true, true, true);
+// → true
 
-and(true, false, true, true);
-// false
+xboolean.and(true, false, true, true);
+// → false
 ```
 
 <br>

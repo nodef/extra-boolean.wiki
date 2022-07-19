@@ -1,11 +1,4 @@
-Checks if ith value is true.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-boolean/select),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-boolean),
-🏃 [RunKit](https://npm.runkit.com/@extra-boolean/select),
-🌔 [Minified](https://www.npmjs.com/package/@extra-boolean/select.min),
-📜 [Files](https://unpkg.com/@extra-boolean/select/),
-📰 [JSDoc](https://nodef.github.io/extra-boolean/),
-📘 [Wiki](https://github.com/nodef/extra-boolean/wiki/).
+Check if iᵗʰ boolean is true.
 
 <br>
 
@@ -23,19 +16,19 @@ select(i, [a], [b], [c], [d], [e], [f], [g], [h])
 ```
 
 ```javascript
-const {select} = require("extra-boolean");
+const xboolean = require('extra-boolean');
 
-select(0, true, false);
-// true            ^
+xboolean.select(0, true, false);
+// → true          ^
 
-select(1, true, false);
-// false                  ^
+xboolean.select(1, true, false);
+// → false                ^
 
-select(1, true, true, false, false);
-// true                  ^
+xboolean.select(1, true, true, false, false);
+// → true                ^
 
-select(2, true, true, false, false);
-// false                        ^
+xboolean.select(2, true, true, false, false);
+// → false                      ^
 ```
 
 <br>

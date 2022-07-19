@@ -1,11 +1,4 @@
-Checks if even no. of values are true.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-boolean/xnor),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-boolean),
-🏃 [RunKit](https://npm.runkit.com/@extra-boolean/xnor),
-🌔 [Minified](https://www.npmjs.com/package/@extra-boolean/xnor.min),
-📜 [Files](https://unpkg.com/@extra-boolean/xnor/),
-📰 [JSDoc](https://nodef.github.io/extra-boolean/),
-📘 [Wiki](https://github.com/nodef/extra-boolean/wiki/).
+Check if even number of booleans are true.
 
 > Similar: [xor], [xnor].<br>
 > Similar: [and], [or], [not], [xor].
@@ -25,19 +18,19 @@ xnor([a], [b], [c], [d], [e], [f], [g], [h])
 ```
 
 ```javascript
-const {xnor} = require("extra-boolean");
+const xboolean = require('extra-boolean');
 
-xnor(true, true);
-// true
+xboolean.xnor(true, true);
+// → true
 
-xnor(false, true);
-// false
+xboolean.xnor(false, true);
+// → false
 
-xnor(true, true, false, false);
-// true
+xboolean.xnor(true, true, false, false);
+// → true
 
-xnor(true, true, true, false);
-// false
+xboolean.xnor(true, true, true, false);
+// → false
 ```
 
 <br>

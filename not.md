@@ -1,11 +1,4 @@
-Checks if value is false.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-boolean/not),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-boolean),
-🏃 [RunKit](https://npm.runkit.com/@extra-boolean/not),
-🌔 [Minified](https://www.npmjs.com/package/@extra-boolean/not.min),
-📜 [Files](https://unpkg.com/@extra-boolean/not/),
-📰 [JSDoc](https://nodef.github.io/extra-boolean/),
-📘 [Wiki](https://github.com/nodef/extra-boolean/wiki/).
+Check if a boolean is false.
 
 > Similar: [and], [or], [not], [xor].
 
@@ -17,13 +10,13 @@ not(a)
 ```
 
 ```javascript
-const {not} = require("extra-boolean");
+const xboolean = require('extra-boolean');
 
-not(false);
-// true
+xboolean.not(false);
+// → true
 
-not(true);
-// false
+xboolean.not(true);
+// → false
 ```
 
 <br>

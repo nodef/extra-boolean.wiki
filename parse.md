@@ -1,11 +1,4 @@
-Converts string to boolean.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-boolean/parse),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-boolean),
-🏃 [RunKit](https://npm.runkit.com/@extra-boolean/parse),
-🌔 [Minified](https://www.npmjs.com/package/@extra-boolean/parse.min),
-📜 [Files](https://unpkg.com/@extra-boolean/parse/),
-📰 [JSDoc](https://nodef.github.io/extra-boolean/),
-📘 [Wiki](https://github.com/nodef/extra-boolean/wiki/).
+Convert a string to boolean.
 
 <br>
 
@@ -15,17 +8,17 @@ parse(s)
 ```
 
 ```javascript
-const {parse} = require("extra-boolean");
+const xboolean = require('extra-boolean');
 
-parse("1");
-parse("truthy");
-parse("not off");
-// true
+xboolean.parse('1');
+xboolean.parse('truthy');
+xboolean.parse('not off');
+// → true
 
-parse("not true");
-parse("inactive");
-parse("disabled");
-// false
+xboolean.parse('not true');
+xboolean.parse('inactive');
+xboolean.parse('disabled');
+// → false
 ```
 
 <br>

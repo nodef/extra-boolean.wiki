@@ -1,11 +1,4 @@
-Checks if any value is false.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-boolean/nand),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-boolean),
-🏃 [RunKit](https://npm.runkit.com/@extra-boolean/nand),
-🌔 [Minified](https://www.npmjs.com/package/@extra-boolean/nand.min),
-📜 [Files](https://unpkg.com/@extra-boolean/nand/),
-📰 [JSDoc](https://nodef.github.io/extra-boolean/),
-📘 [Wiki](https://github.com/nodef/extra-boolean/wiki/).
+Check if any boolean is false.
 
 > Similar: [and], [nand].<br>
 > Similar: [and], [or], [not], [xor].
@@ -25,19 +18,19 @@ nand([a], [b], [c], [d], [e], [f], [g], [h])
 ```
 
 ```javascript
-const {nand} = require("extra-boolean");
+const xboolean = require('extra-boolean');
 
-nand(true, false);
-// true
+xboolean.nand(true, false);
+// → true
 
-nand(true, true);
-// false
+xboolean.nand(true, true);
+// → false
 
-nand(true, true, false, true);
-// true
+xboolean.nand(true, true, false, true);
+// → true
 
-nand(true, true, true, true);
-// false
+xboolean.nand(true, true, true, true);
+// → false
 ```
 
 <br>

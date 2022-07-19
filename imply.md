@@ -1,11 +1,4 @@
-Checks if antecedent ⇒ consequent (a ⇒ b).<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-boolean/imply),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-boolean),
-🏃 [RunKit](https://npm.runkit.com/@extra-boolean/imply),
-🌔 [Minified](https://www.npmjs.com/package/@extra-boolean/imply.min),
-📜 [Files](https://unpkg.com/@extra-boolean/imply/),
-📰 [JSDoc](https://nodef.github.io/extra-boolean/),
-📘 [Wiki](https://github.com/nodef/extra-boolean/wiki/).
+Check if antecedent ⇒ consequent.
 
 > Similar: [imply], [nimply].<br>
 > Similar: [imply], [eq].
@@ -19,19 +12,19 @@ imply(a, b)
 ```
 
 ```javascript
-const {imply} = require("extra-boolean");
+const xboolean = require('extra-boolean');
 
-imply(false, false);
-// true
+xboolean.imply(false, false);
+// → true
 
-imply(false, true);
-// true
+xboolean.imply(false, true);
+// → true
 
-imply(true, true);
-// true
+xboolean.imply(true, true);
+// → true
 
-imply(true, false);
-// false
+xboolean.imply(true, false);
+// → false
 ```
 
 <br>
